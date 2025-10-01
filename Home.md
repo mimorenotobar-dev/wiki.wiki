@@ -73,7 +73,7 @@ Informe final de análisis y resultados.
   • Tablas comparativas por prestador, vehículo y toneladas depositadas.  
 
 - **Construcción del Dashboard Interactivo**  
-  • Herramienta de visualización (Excel, Power BI o Tableau).  
+  • Herramienta de visualización (Power BI).  
   • Gráficas dinámicas y filtros personalizables.  
   • Acceso por perfiles de usuario (operativo, gerencial).  
 
@@ -103,7 +103,7 @@ Informe final de análisis y resultados.
 
 ## 4. Restricciones
 - Dependencia de la calidad y disponibilidad de datos entregados por prestadores y áreas internas.  
-- Uso de licencias disponibles en la organización (Excel, Power BI o Tableau).  
+- Uso de licencias disponibles en la organización (Sql Server, Power BI).  
 - Cronograma ajustado a los tiempos definidos por el patrocinador.  
 
 ---
