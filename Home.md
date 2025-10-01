@@ -15,11 +15,22 @@ De esta manera, el título transmite tanto el enfoque innovador del proyecto com
 **Visión:** El proyecto Gestión Inteligente de Residuos se proyecta como una herramienta referente en el ámbito la gestión de la operación del relleno sanitario La Pradera, que permita consolidar un modelo de administración más transparente, innovador y sostenible para la disposición de residuos sólidos. A largo plazo, busca convertirse en la base para la implementación de estrategias de analítica predictiva y de optimización logística, contribuyendo al cumplimiento de los objetivos estratégicos de la organización.
   
 
-**Objetivo General:** Diseñar e implementar un *dashboard* estadístico interactivo que registre, analice y compare la información de prestadores, vehículos y toneladas, optimizando la gestión operativa y apoyando la toma de decisiones estratégicas.  
+**Objetivo General:** Diseñar e implementar un dashboard estadístico interactivo que permita registrar, analizar y comparar la información relacionada con los prestadores de servicio, la cantidad de vehículos y las toneladas de residuos depositados en el Relleno Sanitario La Pradera, con el fin de optimizar la gestión operativa, fortalecer la transparencia y apoyar la toma de decisiones estratégicas en diferentes horizontes temporales (diario, semanal, mensual, trimestral, semestral y anual).
 
-**Alcance Inicial:** Recolección de datos históricos, indicadores descriptivos, comparación temporal, construcción de dashboard y documentación en wiki (acta, interesados, WBS, Gantt, matriz de interesados).  
 
-**Entregables Esperados:** Acta de constitución, matriz de interesados, WBS, cronograma visual, dashboard estadístico implementado, informe final de análisis.  
+**Alcance Inicial:** Recolección y consolidación de datos históricos.
+Desarrollo de indicadores descriptivos (media, moda, desviación, máximos/mínimos, porcentajes).
+Comparación por rangos temporales (día, semana, mes, trimestre, semestre, año).
+Construcción del dashboard interactivo (Excel/Power BI/Tableau).
+Documentación en wiki del proyecto (acta, interesados, WBS, Gantt, matriz de interesados).
+  
+
+**Entregables Esperados:** Acta de constitución en la wiki.
+Matriz de interesados en Excel y publicada en la wiki.
+WBS y cronograma en formato visual.
+Dashboard estadístico implementado.
+Informe final de análisis y resultados.
+ 
 
 **Stakeholders:**
 - Patrocinador: Proceso de Disposición Final de EMVARIAS  
