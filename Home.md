@@ -139,11 +139,8 @@ Informe final de análisis y resultados.
 ![Calidad](https://github.com/mimorenotobar-dev/wiki/raw/main/images/calidad.png)
 
 ### Gestión de la Comunicación
-| Medio              | Frecuencia | Responsable        |
-|--------------------|------------|-------------------|
-| Reunión de avance  | Semanal    | Jefe de Proyecto  |
-| Reporte de estado  | Quincenal  | Equipo Técnico    |
-| Informe final      | Semana 8   | Coordinador       |
+
+![Comunicación](https://github.com/mimorenotobar-dev/wiki/raw/main/images/comunicacion.png)
 
 ---
 
