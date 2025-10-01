@@ -1,9 +1,16 @@
 # Wiki Proyecto: Gestión Inteligente de Residuos
 
 ## Introducción
-**Justificación:** El proyecto busca implementar un sistema de análisis y visualización avanzada que permita optimizar la administración de los residuos sólidos en el Relleno Sanitario La Pradera, apoyando la sostenibilidad ambiental y la eficiencia operativa.  
+**Justificación:** El proyecto recibe el nombre “Gestión Inteligente de Residuos” porque refleja la finalidad de implementar un sistema de análisis y visualización avanzada que permita optimizar la administración de los residuos sólidos en el Relleno Sanitario La Pradera.
 
-**Misión:** Diseñar e implementar un *dashboard* estadístico interactivo que integre información sobre los prestadores, cantidad de vehículos y toneladas de residuos dispuestos.  
+El término Gestión hace referencia al proceso de planificación, control y seguimiento de las operaciones relacionadas con la disposición final de residuos. El adjetivo Inteligente enfatiza el uso de herramientas tecnológicas y de analítica de datos, como dashboards interactivos y estadística descriptiva, que proporcionan información clara, precisa y en tiempo real para la toma de decisiones. Finalmente, Residuos delimita el objeto de aplicación del proyecto, enmarcado en la eficiencia operativa.
+
+De esta manera, el título transmite tanto el enfoque innovador del proyecto como su alineación con los objetivos estratégicos de la organización, orientados a mejorar la transparencia, la eficiencia y el control en la disposición de residuos sólidos.
+  
+
+**Misión:** <img width="9365" height="81" alt="image" src="https://github.com/user-attachments/assets/6b4e526b-d4d7-4382-bb21-596d7738ffd1" />
+ 
+  
 
 **Visión:** Convertirse en una herramienta referente en gestión ambiental y analítica de datos, que permita un modelo innovador y sostenible de disposición de residuos sólidos.  
 
