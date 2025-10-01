@@ -50,9 +50,6 @@ Informe final de análisis y resultados.
 
 ![Matriz de Interesados](https://github.com/mimorenotobar-dev/wiki/raw/main/images/matrizinteresados.png)
 
-### Visión del Proyecto
-Descripción de la contribución a objetivos estratégicos y beneficios esperados.  
-Formato: Página *Visión del Proyecto*.
 
 ---
 
