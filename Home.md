@@ -115,11 +115,8 @@ Informe final de análisis y resultados.
 
 
 ### Cronograma del Proyecto
-| Tarea                 | Inicio   | Fin      | Duración   |
-|------------------------|----------|----------|------------|
-| Fase 1: Iniciación     | Semana 1 | Semana 4 | 4 semanas  |
-| Fase 2: Planeación     | Semana 5 | Semana 6 | 2 semanas  |
-| Fase 3: Ejecución      | Semana 7 | Semana 8 | 2 semanas  |
+
+![Cronograma](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
 
 ### Presupuesto del Proyecto
 | Concepto             | Costo Estimado |
