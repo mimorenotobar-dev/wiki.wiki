@@ -131,12 +131,8 @@ Informe final de análisis y resultados.
 ## Fase 3: Grupo de Ejecución (Semana 6)
 
 ### Asignación de Tareas
-| Miembro     | Rol              | Responsabilidades        |
-|-------------|------------------|--------------------------|
-| Coordinador | Jefe de Proyecto | Supervisión general      |
-| Analista 1  | Equipo Técnico   | Integración de datos     |
-| Analista 2  | Equipo Técnico   | Diseño de indicadores    |
-| TI Soporte  | Equipo Técnico   | Mantenimiento plataforma |
+
+![Tareas](https://github.com/mimorenotobar-dev/wiki/raw/main/images/tareas.png)
 
 ### Plan de Calidad
 
