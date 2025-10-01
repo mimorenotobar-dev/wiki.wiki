@@ -8,11 +8,12 @@ El término Gestión hace referencia al proceso de planificación, control y seg
 De esta manera, el título transmite tanto el enfoque innovador del proyecto como su alineación con los objetivos estratégicos de la organización, orientados a mejorar la transparencia, la eficiencia y el control en la disposición de residuos sólidos.
   
 
-**Misión:** <img width="9365" height="81" alt="image" src="https://github.com/user-attachments/assets/6b4e526b-d4d7-4382-bb21-596d7738ffd1" />
+**Misión:** El proyecto Gestión Inteligente de Residuos tiene como misión diseñar e implementar un dashboard estadístico interactivo que integre información sobre los prestadores, la cantidad de vehículos y las toneladas de residuos dispuestos en el Relleno Sanitario La Pradera. Su propósito es optimizar la gestión operativa mediante el análisis descriptivo de datos en distintos horizontes de tiempo (diario, semanal, mensual, trimestral, semestral y anual), facilitando la toma de decisiones informada, eficiente y sostenible.
  
   
 
-**Visión:** Convertirse en una herramienta referente en gestión ambiental y analítica de datos, que permita un modelo innovador y sostenible de disposición de residuos sólidos.  
+**Visión:** El proyecto Gestión Inteligente de Residuos se proyecta como una herramienta referente en el ámbito la gestión de la operación del relleno sanitario La Pradera, que permita consolidar un modelo de administración más transparente, innovador y sostenible para la disposición de residuos sólidos. A largo plazo, busca convertirse en la base para la implementación de estrategias de analítica predictiva y de optimización logística, contribuyendo al cumplimiento de los objetivos estratégicos de la organización.
+  
 
 **Objetivo General:** Diseñar e implementar un *dashboard* estadístico interactivo que registre, analice y compare la información de prestadores, vehículos y toneladas, optimizando la gestión operativa y apoyando la toma de decisiones estratégicas.  
 
