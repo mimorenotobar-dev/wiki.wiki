@@ -44,7 +44,10 @@ Informe final de análisis y resultados.
 ## Fase 1: Grupo de Iniciación (Semana 4)
 
 ### Acta de Constitución
-[Ver Acta de Constitución en el navegador](docs/Acta_Constitucion_Gestion_Inteligente_Residuos.pdf)
+[📄 Descargar Acta de Constitución](https://github.com/mimorenotobar-dev/wiki/raw/main/docs/Acta_Constitucion_Gestion_Inteligente_Residuos.pdf)
+
+
+
 
 Contendrá objetivo general, alcance inicial y entregables, con los interesados clave y sus roles.  
 Formato: Página *Acta de Constitución*.
