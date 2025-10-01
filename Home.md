@@ -119,19 +119,12 @@ Informe final de análisis y resultados.
 ![Cronograma](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
 
 ### Presupuesto del Proyecto
-| Concepto             | Costo Estimado |
-|----------------------|-----------------|
-| Licencias de Software| $2,000,000      |
-| Capacitación         | $1,500,000      |
-| Desarrollo Dashboard | $3,000,000      |
-| **Total**            | **$6,500,000**  |
+
+![Presupuesto](https://github.com/mimorenotobar-dev/wiki/raw/main/images/presupuesto.png)
 
 ### Matriz de Riesgos
-| Riesgo                        | Probabilidad | Impacto | Mitigación                       |
-|-------------------------------|--------------|---------|----------------------------------|
-| Retraso en entrega de datos   | Alta         | Alto    | Definir acuerdos con prestadores |
-| Fallas técnicas del dashboard | Media        | Alto    | Pruebas piloto y soporte TI      |
-| Falta de adopción por usuarios| Baja         | Medio   | Capacitación y acompañamiento    |
+
+![Riezgos](https://github.com/mimorenotobar-dev/wiki/raw/main/images/riezgos.png)
 
 ---
 
@@ -146,11 +139,8 @@ Informe final de análisis y resultados.
 | TI Soporte  | Equipo Técnico   | Mantenimiento plataforma |
 
 ### Plan de Calidad
-| Criterio     | Descripción                   | Método de Verificación |
-|--------------|-------------------------------|------------------------|
-| Disponibilidad | Dashboard disponible 99%    | Monitoreo semanal      |
-| Exactitud      | Datos correctos y completos | Auditoría de datos     |
-| Usabilidad     | Interfaz clara e intuitiva  | Pruebas de usuario     |
+
+![Calidad](https://github.com/mimorenotobar-dev/wiki/raw/main/images/calidad.png)
 
 ### Gestión de la Comunicación
 | Medio              | Frecuencia | Responsable        |
