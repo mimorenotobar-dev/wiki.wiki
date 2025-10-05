@@ -33,7 +33,7 @@
 | 7 | Monitoreo | Validar con Usuarios | 4 | 6 | Coordinador | Informe de validación |
 | 8 | Control | Seguimiento Cronograma y Costos | 3 | 7 | Coordinador | Informe de control |
 | 9 | Cierre | Lecciones Aprendidas | 2 | 8 | Equipo | Documento final |
-| 10 | Cierre | Publicar Wiki Final | 2 | 9 | Coordinador | Wiki publicada |
+| 10 | Cierre | Publicar Dashboard | 2 | 9 | Coordinador | Dashboard |
 
 **Duración Total:** 36 días hábiles
 
