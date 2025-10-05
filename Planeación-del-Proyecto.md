@@ -155,14 +155,6 @@ El aumento sostenido en la disposición refleja una tendencia ascendente en la g
 
 ---
 
-¿Deseas que ahora te genere una **imagen de dashboard extendido** que integre:
-1. El bloque **histórico global 2022–2025**,  
-2. El **comparativo Medellín 2024–2025**, y  
-3. El **reporte diario agosto 2025** (tabla anterior)?
-
-Podría dejarlo con diseño moderno tipo Power BI (fondos claros, tarjetas KPI y dos gráficos principales).
-
-
 - Diseño de visualizaciones interactivas.  
 - Construcción del dashboard operativo y gerencial.  
 - Documentación del proceso completo en la wiki.
