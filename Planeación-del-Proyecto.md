@@ -56,10 +56,5 @@
 ## **2.6 Plan de Comunicación**
 
 ![Plan de Comunicación](https://github.com/mimorenotobar-dev/wiki/raw/main/images/comunicacion.png)
-| Interesado | Medio | Frecuencia | Responsable |
-|-------------|--------|-------------|-------------|
-| Patrocinador | Teams | Semanal | Coordinador |
-| Equipo Técnico | Chat interno | Diario | Coordinador |
-| Usuarios Finales | Correo | Quincenal | Analista BI |
 
 ---
