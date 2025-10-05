@@ -22,22 +22,7 @@
 
 ## **2.2 Cronograma Detallado**
 
-| ID | Fase | Actividad | Duración (días) | Predecesor | Responsable | Entregable |
-|----|-------|------------|------------------|-------------|--------------|-------------|
-| 1 | Inicio | Elaborar Acta y Matriz de Interesados | 5 | — | Coordinador | Acta aprobada |
-| 2 | Planeación | Definir Alcance, WBS y Cronograma | 5 | 1 | Equipo Técnico | Plan de Proyecto |
-| 3 | Planeación | Presupuesto y Matriz de Riesgos | 3 | 2 | Analista | Documentos |
-| 4 | Ejecución | Integrar y Limpiar Datos | 5 | 3 | Analista | Dataset validado |
-| 5 | Ejecución | Diseñar Indicadores Estadísticos | 5 | 4 | Analista BI | Indicadores |
-| 6 | Ejecución | Construir Dashboard Interactivo | 7 | 5 | TI | Dashboard |
-| 7 | Monitoreo | Validar con Usuarios | 4 | 6 | Coordinador | Informe de validación |
-| 8 | Control | Seguimiento Cronograma y Costos | 3 | 7 | Coordinador | Informe de control |
-| 9 | Cierre | Lecciones Aprendidas | 2 | 8 | Equipo | Documento final |
-| 10 | Cierre | Publicar Dashboard | 2 | 9 | Coordinador | Dashboard |
-
-**Duración Total:** 36 días hábiles
-
-> 📊 ![Ver diagrama de Gantt](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
+> 📊 ![Ver diagrama de Gantt](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma2.png)
 
 ---
 
