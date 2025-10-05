@@ -21,6 +21,12 @@ La falta de un sistema de información consolidado limita la visibilidad sobre l
 
 ---
 
+**Misión:** El proyecto Gestión Inteligente de Residuos tiene como misión diseñar e implementar un dashboard estadístico interactivo que integre información sobre los prestadores, la cantidad de vehículos y las toneladas de residuos dispuestos en el Relleno Sanitario La Pradera. Su propósito es optimizar la gestión operativa mediante el análisis descriptivo de datos en distintos horizontes de tiempo (diario, semanal, mensual, trimestral, semestral y anual), facilitando la toma de decisiones informada, eficiente y sostenible.
+ 
+  
+
+**Visión:** El proyecto Gestión Inteligente de Residuos se proyecta como una herramienta referente en el ámbito la gestión de la operación del relleno sanitario La Pradera, que permita consolidar un modelo de administración más transparente, innovador y sostenible para la disposición de residuos sólidos. A largo plazo, busca convertirse en la base para la implementación de estrategias de analítica predictiva y de optimización logística, contribuyendo al cumplimiento de los objetivos estratégicos de la organización.
+
 ## **1.2 Objetivos**
 
 ### 🎯 Objetivo General
