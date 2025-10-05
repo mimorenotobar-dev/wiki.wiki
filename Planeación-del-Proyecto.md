@@ -19,6 +19,22 @@
 ### Actividades Incluidas
 - Recolección, limpieza y consolidación de datos históricos.  
 - Cálculo de indicadores estadísticos descriptivos.  
+#### 📈 Análisis Temporal Diario – Ingreso de Vehículos y Toneladas
+
+Se realizó un seguimiento diario de los vehículos que ingresaron al Relleno Sanitario La Pradera durante el mes de agosto de 2025, con el objetivo de analizar la estabilidad operativa y detectar posibles anomalías.
+
+El siguiente gráfico (integrado en el dashboard) representa la evolución del número de viajes y el peso total depositado, diferenciando la operación de **EMVARIAS** frente al total general.
+
+| **Métrica** | **Total General** | **EMVARIAS** |
+|--------------|-------------------|---------------|
+| Máximo diario | 422 viajes / 4.661,65 t | 252 viajes / 2.572,30 t |
+| Promedio diario (incl. domingos) | 346 viajes / 3.583,59 t | 203 viajes / 2.019,82 t |
+| Promedio diario (sin domingos) | 387 viajes / 4.029,46 t | 227 viajes / 2.280,02 t |
+| Mínimo (sin domingos) | 326 viajes / 3.384,35 t | 195 viajes / 1.891,50 t |
+| Total mensual | 10.714 viajes / 111.091,34 t | 6.282 viajes / 62.614,33 t |
+
+Estos resultados se integran como fuente directa en el **dashboard híbrido**, permitiendo visualizar los patrones temporales y su relación con los indicadores de consistencia (errores de QR, prestadores y municipios).
+
 - Diseño de visualizaciones interactivas.  
 - Construcción del dashboard operativo y gerencial.  
 - Documentación del proceso completo en la wiki.
