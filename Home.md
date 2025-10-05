@@ -6,22 +6,6 @@ Proyecto de Grado
 Autor: Miguel Moreno Tobar
 Repositorio: https://github.com/mimorenotobar-dev/wiki/wiki
 
-## Introducción
-**Justificación:** El proyecto recibe el nombre “Gestión Inteligente de Residuos” porque refleja la finalidad de implementar un sistema de análisis y visualización avanzada que permita optimizar la administración de los residuos sólidos en el Relleno Sanitario La Pradera.
-
-El término Gestión hace referencia al proceso de planificación, control y seguimiento de las operaciones relacionadas con la disposición final de residuos. El adjetivo Inteligente enfatiza el uso de herramientas tecnológicas y de analítica de datos, como dashboards interactivos y estadística descriptiva, que proporcionan información clara, precisa y en tiempo real para la toma de decisiones. Finalmente, Residuos delimita el objeto de aplicación del proyecto, enmarcado en la eficiencia operativa.
-
-De esta manera, el título transmite tanto el enfoque innovador del proyecto como su alineación con los objetivos estratégicos de la organización, orientados a mejorar la transparencia, la eficiencia y el control en la disposición de residuos sólidos.
-  
-
-**Misión:** El proyecto Gestión Inteligente de Residuos tiene como misión diseñar e implementar un dashboard estadístico interactivo que integre información sobre los prestadores, la cantidad de vehículos y las toneladas de residuos dispuestos en el Relleno Sanitario La Pradera. Su propósito es optimizar la gestión operativa mediante el análisis descriptivo de datos en distintos horizontes de tiempo (diario, semanal, mensual, trimestral, semestral y anual), facilitando la toma de decisiones informada, eficiente y sostenible.
- 
-  
-
-**Visión:** El proyecto Gestión Inteligente de Residuos se proyecta como una herramienta referente en el ámbito la gestión de la operación del relleno sanitario La Pradera, que permita consolidar un modelo de administración más transparente, innovador y sostenible para la disposición de residuos sólidos. A largo plazo, busca convertirse en la base para la implementación de estrategias de analítica predictiva y de optimización logística, contribuyendo al cumplimiento de los objetivos estratégicos de la organización.
-  
-
-**Objetivo General:** Diseñar e implementar un dashboard estadístico interactivo que permita registrar, analizar y comparar la información relacionada con los prestadores de servicio, la cantidad de vehículos y las toneladas de residuos depositados en el Relleno Sanitario La Pradera, con el fin de optimizar la gestión operativa, fortalecer la transparencia y apoyar la toma de decisiones estratégicas en diferentes horizontes temporales (diario, semanal, mensual, trimestral, semestral y anual).
 
 
 **Alcance Inicial:** Recolección y consolidación de datos históricos.
