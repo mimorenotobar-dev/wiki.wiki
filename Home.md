@@ -1,5 +1,11 @@
 # Wiki Proyecto: Gestión Inteligente de Residuos
 
+Especialización en Big Data y Analítica de Datos – ESEIT
+Módulo: Gerencia de Proyectos
+Proyecto de Grado
+Autor: Miguel Moreno Tobar
+Repositorio: https://github.com/mimorenotobar-dev/wiki/wiki
+
 ## Introducción
 **Justificación:** El proyecto recibe el nombre “Gestión Inteligente de Residuos” porque refleja la finalidad de implementar un sistema de análisis y visualización avanzada que permita optimizar la administración de los residuos sólidos en el Relleno Sanitario La Pradera.
 
