@@ -63,6 +63,7 @@ El proyecto aplica un **ciclo de vida híbrido (predictivo–iterativo)**:
 ---
 
 > 📎 **Documentos asociados:**  
-> - [Acta de Constitución](../docs/Acta_Constitucion_Gestion_Inteligente_Residuos.pdf)  
+> - [Acta de Constitución]
 [📄 Descargar Acta de Constitución](https://github.com/mimorenotobar-dev/wiki/raw/main/docs/Acta_Constitucion_Gestion_Inteligente_Residuos.pdf)*.
-> - [Matriz de Interesados](../images/matrizinteresados.png)
+> - [Matriz de Interesados]
+![Matriz de Interesados](https://github.com/mimorenotobar-dev/wiki/raw/main/images/matrizinteresados.png)
