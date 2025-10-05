@@ -23,12 +23,13 @@ El proyecto se ejecutó en **iteraciones semanales**, permitiendo ajustar visual
 
 ## **3.2 Matriz RACI**
 
-| Actividad | Responsable | Aprobador | Consultado | Informado |
-|------------|--------------|------------|-------------|------------|
-| Integración de datos | Analista de Datos | Coordinador | TI | Operaciones |
-| Diseño del dashboard | Analista BI | Coordinador | Usuarios | Patrocinador |
-| Validación | Usuarios | Coordinador | Analista | Patrocinador |
-| Publicación Wiki | Coordinador | Patrocinador | Equipo | Dirección |
+| **Actividad** | **Responsable (R)** | **Aprobador (A)** | **Consultado (C)** | **Informado (I)** | **Descripción** |
+|----------------|---------------------|-------------------|--------------------|-------------------|------------------|
+| **Integración de Datos** | Analista de Datos | Coordinador | Área TI | Operaciones | Recolección, limpieza y consolidación de los datos históricos. |
+| **Diseño del Dashboard** | Analista BI | Coordinador | Usuarios Finales | Patrocinador | Desarrollo de visualizaciones y estructura del tablero principal. |
+| **Validación del Sistema** | Usuarios Finales | Coordinador | Analista de Datos | Patrocinador | Pruebas funcionales y verificación de cumplimiento de indicadores. |
+| **Publicación en Wiki** | Coordinador | Patrocinador | Equipo Técnico | Dirección / Comité Académico | Publicación final del dashboard y documentación del proyecto. |
+| **Control de Calidad y Comunicación** | Coordinador | Patrocinador | Usuarios / TI | Todos los interesados | Garantizar calidad de entregables y flujo de información. |
 
 ---
 
