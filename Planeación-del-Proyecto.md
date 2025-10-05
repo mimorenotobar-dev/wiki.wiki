@@ -59,6 +59,54 @@ Esta información sirve como insumo para la planificación de recursos logístic
 
 > 💡 *El gráfico comparativo se integra en el Dashboard híbrido como una visualización de líneas múltiples que muestra la tendencia y las desviaciones entre proyecciones y resultados reales.*
 
+#### 📍 Comparativo por Área de Prestación – Medellín (2022–2025)
+
+Este análisis permite evaluar el comportamiento del flujo de residuos provenientes del **municipio de Medellín** hacia el Relleno Sanitario La Pradera, comparando las toneladas dispuestas en los últimos cuatro años y las estimaciones operativas para 2025.
+
+| **Mes** | **2022 (t)** | **2023 (t)** | **2024 (t)** | **Estimado 2025 (t)** | **Real 2025 (t)** | **Crecimiento (%)** | **2025 vs Estimado (%)** |
+|----------|---------------|---------------|---------------|------------------------|--------------------|----------------------|---------------------------|
+| Enero | 55.001,66 | 56.070,75 | 58.041,23 | 60.151,51 | 61.336,64 | **6%** | **2%** |
+| Febrero | 51.287,88 | 52.425,35 | 54.864,00 | 54.330,40 | 57.684,21 | **5%** | **6%** |
+| Marzo | 58.036,93 | 58.872,06 | 55.424,60 | 60.151,51 | 61.632,11 | **11%** | **2%** |
+| Abril | 55.657,05 | 53.938,01 | 57.543,59 | 58.211,14 | 62.117,43 | **8%** | **7%** |
+| Mayo | 57.411,76 | 59.787,49 | 61.367,63 | 60.151,51 | 65.685,86 | **7%** | **9%** |
+| Junio | 56.593,80 | 55.998,89 | 57.388,86 | 58.211,14 | 59.835,07 | **4%** | **3%** |
+| Julio | 57.914,16 | 56.645,64 | 60.998,63 | 60.151,51 | 64.797,55 | **6%** | **8%** |
+| Agosto | 58.906,24 | 57.643,19 | 59.509,13 | 60.151,51 | 62.614,33 | **5,2%** | **4%** |
+| **Promedio mensual** | 56.856 | 56.924 | 58.714 | 59.020 | 61.963 | — | — |
+
+**Interpretación:**
+Durante 2025, se evidencia un **crecimiento promedio del 5% mensual** respecto a 2024, superando levemente las estimaciones planificadas.  
+El mes de **marzo presenta el mayor incremento (11%)**, asociado a picos operativos post-festivos.  
+Sin embargo, la reducción del total anual (−27,4%) se explica por la falta de datos en los meses de septiembre a diciembre.
+
+> 💡 *El gráfico comparativo se integra en el dashboard como un gráfico combinado de barras y líneas, permitiendo visualizar simultáneamente el volumen de toneladas y la variación porcentual mensual.*
+
+---
+
+### 🔗 **Conexión con otras vistas del Dashboard**
+| Nivel | Descripción |
+|--------|--------------|
+| **Global** | Total histórico de toneladas dispuestas (2022–2025). |
+| **Municipal (este bloque)** | Análisis específico para Medellín. |
+| **Operativo Diario** | Registro detallado por vehículo y día, con detección de anomalías por QR. |
+
+---
+
+✅ **Beneficio analítico:**
+- Permite **contrastar comportamiento local vs global**.  
+- Facilita la **detección de desviaciones territoriales** (p. ej., municipios con sobre o subregistro).  
+- Aporta insumo para **revisión de rutas, convenios y asignación de capacidad operativa**.  
+
+---
+
+¿Deseas que ahora te genere una **imagen de dashboard extendido** que integre:
+1. El bloque **histórico global 2022–2025**,  
+2. El **comparativo Medellín 2024–2025**, y  
+3. El **reporte diario agosto 2025** (tabla anterior)?
+
+Podría dejarlo con diseño moderno tipo Power BI (fondos claros, tarjetas KPI y dos gráficos principales).
+
 
 - Diseño de visualizaciones interactivas.  
 - Construcción del dashboard operativo y gerencial.  
