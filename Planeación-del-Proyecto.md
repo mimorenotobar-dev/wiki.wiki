@@ -98,6 +98,61 @@ Sin embargo, la reducción del total anual (−27,4%) se explica por la falta de
 - Facilita la **detección de desviaciones territoriales** (p. ej., municipios con sobre o subregistro).  
 - Aporta insumo para **revisión de rutas, convenios y asignación de capacidad operativa**.  
 
+### ♻️ Capacidad por Vaso del Relleno Sanitario La Pradera
+
+El relleno sanitario La Pradera cuenta con varios vasos de disposición, cada uno con diferente período de operación y capacidad. La siguiente tabla presenta el total histórico de toneladas dispuestas por vaso.
+
+| **Vaso** | **Toneladas Dispuestas (t)** | **Porcentaje del Total (%)** |
+|-----------|-------------------------------|-------------------------------|
+| Carrilera | 733.956,70 | 3,83 |
+| Música | 6.962.784,32 | 36,36 |
+| Altair | 11.455.895,47 | 59,82 |
+| Música 2 | 991.507,77 | 5,18 |
+| **Total General** | **19.152.636,49** | **100,00** |
+
+> 💡 *El Vaso Altair representa el principal frente operativo del relleno, con cerca del 60% del total de toneladas históricamente dispuestas.*
+
+#### 🔍 Análisis complementario
+- Se observa una **transición progresiva** de los vasos Carrilera → Música → Altair, reflejando la evolución de la infraestructura de disposición final.  
+- El conocimiento de la **distribución por vaso** es esencial para proyectar la **vida útil restante** y estimar **nuevas celdas o ampliaciones**.  
+- En el dashboard, este bloque se representa mediante un **gráfico de dona** con colores diferenciados por vaso.
+
+#### 📊 Visualización en Dashboard
+- **Tipo:** Gráfico de dona  
+- **Títulos:** “Distribución de Toneladas por Vaso del Relleno”  
+- **Colores:** Azul (Carrilera), Verde (Música), Naranja (Altair), Morado (Música 2)  
+- **Indicadores:** Total histórico, vaso más cargado, porcentaje de participación
+
+---
+
+### 🔗 **Relación con otros indicadores**
+| Sección | Relación |
+|----------|-----------|
+| **Indicadores Generales (2024–2025)** | Permite contrastar crecimiento mensual con capacidad física del relleno. |
+| **Análisis Operativo Diario** | Identifica patrones de descarga y posibles sobreusos de un vaso específico. |
+| **Planificación Estratégica** | Soporte para decisiones de ampliación y manejo ambiental. |
+
+
+## 📈 Comparativo Global de Toneladas Dispuestas 2024–2025
+
+| **Año** | **Toneladas Dispuestas (t)** | **Crecimiento (%)** |
+|----------|-------------------------------|----------------------|
+| 2024 | 465.137,67 | — |
+| 2025 | 495.703,20 | **+6,57%** |
+
+> 📊 *El relleno sanitario La Pradera presenta un crecimiento del 6,57% en toneladas dispuestas respecto al mismo periodo de 2024.*
+
+### 🔍 Análisis
+El aumento sostenido en la disposición refleja una tendencia ascendente en la generación de residuos. Este comportamiento refuerza la importancia de:
+- Fortalecer la trazabilidad diaria y semanal.
+- Evaluar la capacidad de los vasos activos (particularmente Altair).
+- Implementar un sistema de alertas tempranas en el dashboard para monitorear incrementos fuera de tendencia.
+
+### 🎨 Visualización en Dashboard
+- **Tipo:** Barras comparativas o tarjetas KPI.
+- **Colores:** Azul (2024), Verde (2025), Dorado (crecimiento).
+- **Indicadores:** Toneladas históricas, variación porcentual y proyección anual.
+
 ---
 
 ¿Deseas que ahora te genere una **imagen de dashboard extendido** que integre:
