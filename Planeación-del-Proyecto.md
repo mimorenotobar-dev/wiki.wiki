@@ -39,8 +39,6 @@
 
 ## **2.2 Cronograma Detallado**
 
-![Cronograma](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
-
 | ID | Fase | Actividad | Duración (días) | Predecesor | Responsable | Entregable |
 |----|-------|------------|------------------|-------------|--------------|-------------|
 | 1 | Inicio | Elaborar Acta y Matriz de Interesados | 5 | — | Coordinador | Acta aprobada |
@@ -56,7 +54,7 @@
 
 **Duración Total:** 36 días hábiles
 
-> 📊 [Ver diagrama de Gantt](../images/A_Gantt_chart_in_a_digital_image_displays_a_projec.png)
+> 📊 ![Ver diagrama de Gantt](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
 
 ---
 
