@@ -39,6 +39,8 @@
 
 ## **2.2 Cronograma Detallado**
 
+![Matriz de Interesados](https://github.com/mimorenotobar-dev/wiki/raw/main/images/cronograma.png)
+
 | ID | Fase | Actividad | Duración (días) | Predecesor | Responsable | Entregable |
 |----|-------|------------|------------------|-------------|--------------|-------------|
 | 1 | Inicio | Elaborar Acta y Matriz de Interesados | 5 | — | Coordinador | Acta aprobada |
