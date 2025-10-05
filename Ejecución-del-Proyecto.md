@@ -32,6 +32,36 @@ El proyecto se ejecutó en **iteraciones semanales**, permitiendo ajustar visual
 | **Control de Calidad y Comunicación** | Coordinador | Patrocinador | Usuarios / TI | Todos los interesados | Garantizar calidad de entregables y flujo de información. |
 
 ---
+## 🧾 3.2 Actas de Reunión y Evidencias Documentales
+
+Durante la ejecución del proyecto se realizaron reuniones periódicas de coordinación, seguimiento y validación con los distintos interesados.  
+Cada sesión fue registrada mediante **actas de reunión** que documentan los acuerdos, decisiones y compromisos asumidos.  
+
+Estas actas constituyen evidencia formal del trabajo colaborativo entre el **Coordinador**, el **Equipo Técnico**, los **Usuarios Finales** y el **Patrocinador**, garantizando trazabilidad de la información y control de cambios.
+
+---
+
+### 📅 **Listado de Actas Registradas**
+
+| **N°** | **Fecha** | **Tema principal** | **Participantes** | **Tipo de reunión** | **Evidencia / Link** |
+|--------|------------|--------------------|--------------------|----------------------|----------------------|
+| 1 | 2025-09-02 | Plan de trabajo inicial y revisión del alcance | Coordinador, Analista BI, TI | Kick-off | [📄 Acta_01_Inicio.pdf](../docs/Acta_01_Inicio.pdf) |
+| 2 | 2025-09-09 | Validación de estructura de datos y limpieza | Coordinador, Analista de Datos, TI | Técnica | [📄 Acta_02_Datos.pdf](../docs/Acta_02_Datos.pdf) |
+| 3 | 2025-09-15 | Prototipo de dashboard y ajustes visuales | Coordinador, Analista BI, Usuarios | Validación | [📄 Acta_03_Prototipo.pdf](../docs/Acta_03_Prototipo.pdf) |
+| 4 | 2025-09-22 | Revisión de indicadores y plan de comunicación | Coordinador, Patrocinador | Seguimiento | [📄 Acta_04_Seguimiento.pdf](../docs/Acta_04_Seguimiento.pdf) |
+| 5 | 2025-09-30 | Validación final del dashboard | Coordinador, Usuarios, Comité Académico | Cierre técnico | [📄 Acta_05_Validacion.pdf](../docs/Acta_05_Validacion.pdf) |
+
+---
+
+### 🧩 **Evidencias Adicionales**
+
+A continuación se anexan los principales documentos generados durante la ejecución:
+- 📊 *Dataset consolidado* → [datasets/datos_operativos.csv](../datasets/datos_operativos.csv)  
+- 📈 *Dashboard Power BI* → [visualizaciones/Dashboard.pbix](../visualizaciones/Dashboard.pbix)  
+- 🧮 *Indicadores estadísticos* (media, desviación, moda, etc.) → [docs/Indicadores.xlsx](../docs/Indicadores.xlsx)  
+- 📚 *Manual de usuario del Dashboard* → [docs/Manual_Usuario.pdf](../docs/Manual_Usuario.pdf)
+
+---
 
 ## **3.3 Gestión de Calidad y Comunicación**
 
