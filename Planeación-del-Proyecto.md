@@ -16,6 +16,8 @@
 
 ## **2.1 Alcance del Proyecto**
 
+![Alcance del Proyecto](https://github.com/mimorenotobar-dev/wiki/raw/main/images/alcance.png)
+
 ### Actividades Incluidas
 - Recolección, limpieza y consolidación de datos históricos.  
 - Cálculo de indicadores estadísticos descriptivos.  
