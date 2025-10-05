@@ -18,25 +18,6 @@
 
 ![Alcance del Proyecto](https://github.com/mimorenotobar-dev/wiki/raw/main/images/alcance.png)
 
-### Actividades Incluidas
-- Recolección, limpieza y consolidación de datos históricos.  
-- Cálculo de indicadores estadísticos descriptivos.  
-- Diseño de visualizaciones interactivas.  
-- Construcción del dashboard operativo y gerencial.  
-- Documentación del proceso completo en la wiki.
-
-### Exclusiones
-- Modelos predictivos y sistemas transaccionales.  
-- Integraciones con plataformas externas no validadas.  
-
-### Restricciones
-- Dependencia de calidad de datos.  
-- Disponibilidad de licencias y recursos internos.
-
-### Supuestos
-- Entrega oportuna de datos por prestadores.  
-- Participación activa de las áreas operativas.
-
 ---
 
 ## **2.2 Cronograma Detallado**
