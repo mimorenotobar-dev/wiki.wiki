@@ -60,14 +60,7 @@
 
 ## **2.3 Presupuesto del Proyecto**
 
-| Recurso | Rol | Costo (COP) | Duración | Subtotal |
-|----------|------|-------------|-----------|-----------|
-| Coordinador | Jefe de Proyecto | 120,000 | 10 | 1,200,000 |
-| Analista de Datos | Limpieza de datos | 100,000 | 15 | 1,500,000 |
-| Analista BI | Dashboard | 100,000 | 10 | 1,000,000 |
-| Área TI | Soporte técnico | 80,000 | 8 | 640,000 |
-| Licencias Power BI | Software | — | — | 300,000 |
-| **Total Estimado** |  |  |  | **$4,640,000** |
+![Presupuesto](https://github.com/mimorenotobar-dev/wiki/raw/main/images/presupuesto.png)
 
 ---
 
