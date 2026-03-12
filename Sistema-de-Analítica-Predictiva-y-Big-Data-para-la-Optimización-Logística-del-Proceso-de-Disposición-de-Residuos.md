@@ -139,7 +139,6 @@ E --> F[Dashboard Power BI]
 Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
 ```
-
 ## 8.3 Modelo Predictivo (Python XGBoost)
 
 ```python
