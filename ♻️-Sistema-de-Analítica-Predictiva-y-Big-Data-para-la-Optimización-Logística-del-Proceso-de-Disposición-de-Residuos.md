@@ -64,7 +64,7 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ---
 
-## 🟧7. Roles u-y responsabilidaes
+## 🟧7. Roles y responsabilidaes
 
 
 
@@ -101,9 +101,8 @@ Dashboard | Mayo 2026 |
 Entrega final | 1 junio 2026 |
 
 ---
----
 
-## 🟧6. Cronograma
+## 🟧11. Estructura de trabajo (WBS)
 
 | Fase | Fecha |
 |-----|------|
@@ -117,7 +116,21 @@ Entrega final | 1 junio 2026 |
 
 ---
 
-## 🟧7. Beneficios Esperados
+## 🟧12. Cronograma
+
+| Fase | Fecha |
+|-----|------|
+Inicio del proyecto | Marzo 2026 |
+Planeación | Marzo 2026 |
+Preparación de datos | Abril 2026 |
+Análisis de datos | Abril 2026 |
+Modelado predictivo | Mayo 2026 |
+Dashboard | Mayo 2026 |
+Entrega final | 1 junio 2026 |
+
+---
+
+## 🟧13. Beneficios Esperados
 
 - Optimización de tiempos operativos
 - Mejor gestión logística
@@ -127,9 +140,9 @@ Entrega final | 1 junio 2026 |
 
 ---
 
-## 🟧8. Diseño de la Solución Analítica
+## 🟧14. Diseño de la Solución Analítica
 
-## 8.1. ## Arquitectura del Sistema de Analítica
+## 14.1. ## Arquitectura del Sistema de Analítica
 
 La arquitectura del sistema propuesto se basa en una integración directa entre la base de datos operacional del proceso de disposición de residuos y herramientas de analítica de datos.
 
@@ -137,37 +150,37 @@ Dado que la información operativa se encuentra almacenada en una base de datos 
 
 La arquitectura propuesta se compone de los siguientes componentes:
 
-1. **Base de Datos Operacional**
+14.2. **Base de Datos Operacional**
    - Motor de base de datos: MySQL
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
-2. **Extracción de Datos**
+14.3. **Extracción de Datos**
    - Conexión directa a la base de datos mediante consultas SQL.
    - Herramientas utilizadas: Python y librerías de conexión a MySQL.
 
-3. **Procesamiento y Preparación de Datos**
+14.4. **Procesamiento y Preparación de Datos**
    - Limpieza, transformación y preparación de los datos.
    - Herramientas utilizadas:
      - Pandas
      - NumPy
      - SQL
 
-4. **Analítica y Modelos Predictivos**
+14.5. **Analítica y Modelos Predictivos**
    - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
    - Algoritmos utilizados:
      - XGBoost
      - Random Forest
      - Modelos de regresión
 
-5. **Generación de Dataset Analítico**
+14.6. **Generación de Dataset Analítico**
    - Creación de conjuntos de datos preparados para análisis y visualización.
 
-6. **Visualización y Dashboard**
+14.7. **Visualización y Dashboard**
    - Implementación de dashboards interactivos para el monitoreo de la operación.
    - Herramienta utilizada: Power BI.
 
-### Flujo de la Arquitectura
+14.8. ### Flujo de la Arquitectura
 
 ```mermaid
 flowchart LR
@@ -181,7 +194,7 @@ E --> F[Dashboard Power BI]
 
 Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
-## 8.3 Modelo Predictivo (Python XGBoost)
+## 14.9. Modelo Predictivo (Python XGBoost)
 
 ```python
 import pandas as pd
@@ -201,7 +214,7 @@ model.fit(X_train,y_train)
 pred = model.predict(X_test)
 ```
 
-## 8.4 Diseño del Dashboard
+## 14.10. Diseño del Dashboard
 
 - Operación diaria
 - Congestión por horario
@@ -211,14 +224,14 @@ pred = model.predict(X_test)
 - Indicadores estratégicos
 - Impacto ambiental
 
-## 8.5 Optimización Logística
+## 🟧15. Optimización Logística
 
 Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
 
 
 
 --
-## 🟧9. Conclusión
+## 🟧16. Conclusión
 
 El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
 
