@@ -80,7 +80,7 @@ Operadores de báscula | Operativo | Medio | Medio | Registro de datos operativo
 Administradores de base de datos | Tecnológico | Medio | Alto | Gestión de la base de datos MySQL | Soporte en extracción de datos |
 Prestadores de servicio de aseo | Externo | Medio | Medio | Proveedores de datos operativos | Mantener informados |
 Autoridades ambientales | Regulador | Alto | Medio | Supervisión ambiental | Cumplimiento normativo |
-Miguel Moreno Tobar | Dirección del Proyecto | Alto | Alto | Director del proyecto y analista de datos | Coordinación general |
+Miguel Marino Moreno Tobar | Dirección del Proyecto | Alto | Alto | Director del proyecto y analista de datos | Coordinación general |
 
 
 ---
