@@ -36,7 +36,7 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ---
 
-## 4. Objetivos Específicos
+## 🟧4. Objetivos Específicos
 
 - Consolidar datos históricos.
 - Analizar indicadores operativos.
@@ -46,7 +46,7 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ---
 
-## 5. Alcance
+## 🟧5. Alcance
 
 ### Incluye
 - Preparación de datos
@@ -60,7 +60,7 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ---
 
-## 6. Cronograma
+## 🟧6. Cronograma
 
 | Fase | Fecha |
 |-----|------|
@@ -74,7 +74,7 @@ Entrega final | 1 junio 2026 |
 
 ---
 
-## 7. Beneficios Esperados
+## 🟧7. Beneficios Esperados
 
 - Optimización de tiempos operativos
 - Mejor gestión logística
@@ -84,7 +84,7 @@ Entrega final | 1 junio 2026 |
 
 ---
 
-## 8. Diseño de la Solución Analítica
+## 🟧8. Diseño de la Solución Analítica
 
 ## 8.1. ## Arquitectura del Sistema de Analítica
 
@@ -175,7 +175,7 @@ Simulación de horarios óptimos de ingreso y distribución de vehículos para r
 
 
 --
-## 9. Conclusión
+## 🟧9. Conclusión
 
 El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
 
