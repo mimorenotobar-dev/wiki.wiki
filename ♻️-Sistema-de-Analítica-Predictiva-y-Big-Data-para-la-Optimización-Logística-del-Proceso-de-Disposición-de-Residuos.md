@@ -162,15 +162,43 @@ E10 | Informe Final del Proyecto | Documento que describe el desarrollo del proy
 
 ## 🟧11. Estructura de trabajo (WBS)
 
-| Fase | Fecha |
-|-----|------|
-Inicio del proyecto | Marzo 2026 |
-Planeación | Marzo 2026 |
-Preparación de datos | Abril 2026 |
-Análisis de datos | Abril 2026 |
-Modelado predictivo | Mayo 2026 |
-Dashboard | Mayo 2026 |
-Entrega final | 1 junio 2026 |
+## 🟧 Estructura de Desglose del Trabajo (WBS)
+
+La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planificar, ejecutar y controlar las actividades necesarias para implementar el sistema de analítica predictiva del proceso de disposición de residuos.
+
+| Nivel | Código | Paquete de Trabajo | Descripción |
+|------|------|--------------------|-------------|
+1 | 1.0 | Proyecto de Analítica Predictiva EMVARIAS | Implementación de sistema analítico para optimización logística |
+2 | 1.1 | Inicio del Proyecto | Actividades iniciales de formalización |
+3 | 1.1.1 | Acta de Constitución | Elaboración y aprobación del acta del proyecto |
+3 | 1.1.2 | Identificación de Stakeholders | Identificación de interesados y análisis de influencia |
+2 | 1.2 | Planificación del Proyecto | Planeación general del proyecto |
+3 | 1.2.1 | Definición de Alcance | Definición del alcance del proyecto |
+3 | 1.2.2 | Cronograma del Proyecto | Elaboración del cronograma de actividades |
+3 | 1.2.3 | Análisis de Riesgos | Identificación y evaluación de riesgos |
+3 | 1.2.4 | Definición de Supuestos y Restricciones | Identificación de condiciones del proyecto |
+2 | 1.3 | Preparación de Datos | Actividades de gestión de datos |
+3 | 1.3.1 | Conexión a Base de Datos MySQL | Acceso a la base de datos operativa |
+3 | 1.3.2 | Extracción de Datos | Obtención de datos históricos |
+3 | 1.3.3 | Limpieza y Transformación | Preparación del dataset analítico |
+2 | 1.4 | Análisis de Datos | Análisis exploratorio de la información |
+3 | 1.4.1 | Análisis Descriptivo | Evaluación de indicadores operativos |
+3 | 1.4.2 | Identificación de Patrones | Identificación de tendencias operativas |
+2 | 1.5 | Modelado Predictivo | Desarrollo de modelos analíticos |
+3 | 1.5.1 | Selección de Variables | Definición de variables predictoras |
+3 | 1.5.2 | Entrenamiento del Modelo | Entrenamiento del modelo XGBoost |
+3 | 1.5.3 | Evaluación del Modelo | Validación de desempeño del modelo |
+2 | 1.6 | Desarrollo del Dashboard | Visualización de información |
+3 | 1.6.1 | Diseño de Indicadores | Definición de KPIs operativos |
+3 | 1.6.2 | Desarrollo en Power BI | Construcción del dashboard |
+3 | 1.6.3 | Validación de Visualizaciones | Revisión de resultados |
+2 | 1.7 | Documentación del Proyecto | Documentación técnica |
+3 | 1.7.1 | Documentación de Arquitectura | Descripción de arquitectura de datos |
+3 | 1.7.2 | Documentación de Modelos | Documentación del modelo predictivo |
+3 | 1.7.3 | Publicación en Wiki | Documentación final del proyecto |
+2 | 1.8 | Cierre del Proyecto | Finalización del proyecto |
+3 | 1.8.1 | Informe Final | Elaboración del informe final |
+3 | 1.8.2 | Presentación de Resultados | Presentación del proyecto |
 
 ---
 
