@@ -4,8 +4,99 @@
 **Autor:** Miguel Moreno Tobar  
 **Organización:** Empresas Varias de Medellín (EMVARIAS E.S.P.)  
 **Ubicación:** Relleno Sanitario La Pradera – Donmatías, Antioquia, Colombia
+---
+
+
+# Sistema de Analítica Predictiva para la Optimización Logística del Proceso de Disposición de Residuos
+
+**Autor:** Miguel Moreno Tobar  
+**Organización:** Empresas Varias de Medellín (EMVARIAS E.S.P.)  
+**Ubicación:** Relleno Sanitario La Pradera – Donmatías, Antioquia, Colombia  
+**Fecha:** March 11, 2026
 
 ---
+
+## 1. Acta de Constitución del Proyecto
+
+**Inicio:** 11 marzo 2026  
+**Finalización:** 1 junio 2026  
+
+**Patrocinador:** Proceso de Disposición Final – EMVARIAS  
+**Director del Proyecto:** Profesional 3 – Sistemas de Información  
+
+### Propósito
+Implementar un sistema de analítica de datos y analítica predictiva para optimizar los tiempos logísticos del proceso de recolección, transporte y disposición final de residuos.
+
+---
+
+## 2. Justificación
+
+La operación del relleno sanitario involucra múltiples variables operativas como vehículos, prestadores, toneladas transportadas y horarios de ingreso.
+
+La analítica de datos permitirá:
+- identificar patrones operativos
+- detectar congestión
+- predecir tiempos de operación
+
+---
+
+## 3. Objetivo General
+
+Optimizar los tiempos logísticos del proceso de disposición de residuos mediante analítica de datos y modelos predictivos.
+
+---
+
+## 4. Objetivos Específicos
+
+- Consolidar datos históricos.
+- Analizar indicadores operativos.
+- Identificar patrones logísticos.
+- Desarrollar modelos predictivos.
+- Implementar dashboard analítico.
+
+---
+
+## 5. Alcance
+
+### Incluye
+- Preparación de datos
+- Análisis estadístico
+- Modelos predictivos
+- Dashboard interactivo
+
+### No Incluye
+- Integración con sistemas empresariales
+- Automatización en tiempo real
+
+---
+
+## 6. Cronograma
+
+| Fase | Fecha |
+|-----|------|
+Inicio del proyecto | Marzo 2026 |
+Planeación | Marzo 2026 |
+Preparación de datos | Abril 2026 |
+Análisis de datos | Abril 2026 |
+Modelado predictivo | Mayo 2026 |
+Dashboard | Mayo 2026 |
+Entrega final | 1 junio 2026 |
+
+---
+
+## 7. Beneficios Esperados
+
+- Optimización de tiempos operativos
+- Mejor gestión logística
+- Identificación de cuellos de botella
+- Toma de decisiones basada en datos
+
+---
+
+## 8. Conclusión
+
+El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
+
 
 ## Arquitectura Big Data
 
