@@ -65,8 +65,6 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ## 🟧6. Stakeholders
 
-## 🟧 Matriz de Stakeholders
-
 La siguiente matriz identifica los principales interesados del proyecto, su nivel de poder, su nivel de interés y la estrategia de gestión que se aplicará durante el desarrollo del sistema de analítica predictiva.
 
 | Stakeholder | Tipo | Poder | Interés | Rol en el Proyecto | Estrategia de Gestión |
