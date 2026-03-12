@@ -86,7 +86,57 @@ Entrega final | 1 junio 2026 |
 
 ## 8. Diseño de la Solución Analítica
 
-## 8.1. Arquitectura Big Data
+## 8.1. ## Arquitectura del Sistema de Analítica
+
+La arquitectura del sistema propuesto se basa en una integración directa entre la base de datos operacional del proceso de disposición de residuos y herramientas de analítica de datos.
+
+Dado que la información operativa se encuentra almacenada en una base de datos MySQL en la nube y se cuenta con acceso administrativo a dicha base de datos, no es necesario implementar una arquitectura de Data Lake o Data Warehouse en esta etapa del proyecto.
+
+La arquitectura propuesta se compone de los siguientes componentes:
+
+1. **Base de Datos Operacional**
+   - Motor de base de datos: MySQL
+   - Contiene la información histórica y operativa del proceso de disposición de residuos.
+   - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
+
+2. **Extracción de Datos**
+   - Conexión directa a la base de datos mediante consultas SQL.
+   - Herramientas utilizadas: Python y librerías de conexión a MySQL.
+
+3. **Procesamiento y Preparación de Datos**
+   - Limpieza, transformación y preparación de los datos.
+   - Herramientas utilizadas:
+     - Pandas
+     - NumPy
+     - SQL
+
+4. **Analítica y Modelos Predictivos**
+   - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
+   - Algoritmos utilizados:
+     - XGBoost
+     - Random Forest
+     - Modelos de regresión
+
+5. **Generación de Dataset Analítico**
+   - Creación de conjuntos de datos preparados para análisis y visualización.
+
+6. **Visualización y Dashboard**
+   - Implementación de dashboards interactivos para el monitoreo de la operación.
+   - Herramienta utilizada: Power BI.
+
+### Flujo de la Arquitectura
+
+```mermaid
+flowchart LR
+
+A[Base de Datos MySQL en la nube] --> B[Extracción de datos SQL / Python]
+B --> C[Procesamiento y limpieza de datos]
+C --> D[Modelos predictivos]
+D --> E[Dataset analítico]
+E --> F[Dashboard Power BI]
+```
+
+Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
 flowchart LR
 A[Base de Datos MySQL en la nube] --> B[Extracción SQL / Python]
