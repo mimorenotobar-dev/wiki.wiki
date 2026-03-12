@@ -103,7 +103,7 @@ Autoridades Ambientales | Entidades regulatorias | Gobierno | Supervisión del c
 
 ## 🟧8. Supuestos y restricciones
 
-## 🟧8.1. Supuestos del Proyecto
+### 8.1. Supuestos del Proyecto
 
 Los supuestos representan condiciones que se consideran verdaderas para la planificación y ejecución del proyecto.
 
@@ -115,7 +115,7 @@ S3 | Calidad de los datos | Los registros operativos contienen información conf
 S4 | Disponibilidad de herramientas analíticas | Se cuenta con herramientas como Python y Power BI para el desarrollo del proyecto. | Permite implementar modelos predictivos y visualizaciones. |
 S5 | Apoyo institucional | Se espera apoyo del área de operaciones y sistemas de información para el acceso y validación de datos. | Facilita la implementación y validación del proyecto. |
 
-## 🟧8.2. Restricciones del Proyecto
+### 8.2. Restricciones del Proyecto
 
 Las restricciones representan limitaciones que pueden afectar la ejecución del proyecto.
 
