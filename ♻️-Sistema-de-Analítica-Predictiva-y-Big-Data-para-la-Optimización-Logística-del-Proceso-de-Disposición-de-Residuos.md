@@ -103,8 +103,29 @@ Autoridades Ambientales | Entidades regulatorias | Gobierno | Supervisión del c
 
 ## 🟧8. Supuestos y restricciones
 
+## 🟧8.1. Supuestos del Proyecto
 
+Los supuestos representan condiciones que se consideran verdaderas para la planificación y ejecución del proyecto.
 
+| ID | Supuesto | Descripción | Impacto en el Proyecto |
+|----|----------|-------------|-----------------------|
+S1 | Disponibilidad de datos históricos | Se asume que la base de datos MySQL contiene registros históricos suficientes de la operación del relleno sanitario. | Permite realizar análisis estadísticos y modelos predictivos. |
+S2 | Acceso administrativo a la base de datos | Se cuenta con acceso de administrador a la base de datos del sistema operativo. | Facilita la extracción y procesamiento de los datos. |
+S3 | Calidad de los datos | Los registros operativos contienen información confiable sobre vehículos, toneladas y tiempos de operación. | Permite construir modelos analíticos confiables. |
+S4 | Disponibilidad de herramientas analíticas | Se cuenta con herramientas como Python y Power BI para el desarrollo del proyecto. | Permite implementar modelos predictivos y visualizaciones. |
+S5 | Apoyo institucional | Se espera apoyo del área de operaciones y sistemas de información para el acceso y validación de datos. | Facilita la implementación y validación del proyecto. |
+
+## 🟧8.2. Restricciones del Proyecto
+
+Las restricciones representan limitaciones que pueden afectar la ejecución del proyecto.
+
+| ID | Restricción | Descripción | Impacto |
+|----|-------------|-------------|--------|
+R1 | Limitaciones de infraestructura tecnológica | El proyecto se basa en la infraestructura tecnológica existente. | Puede limitar la escalabilidad del sistema analítico. |
+R2 | Acceso a información sensible | El acceso a los datos operativos puede estar restringido por políticas internas de la organización. | Puede limitar el análisis de ciertas variables. |
+R3 | Tiempo de desarrollo del proyecto | El proyecto debe desarrollarse dentro del periodo académico establecido. | Limita la implementación de funcionalidades avanzadas. |
+R4 | Integración con sistemas empresariales | El sistema analítico no se integrará directamente con los sistemas operativos corporativos en esta fase. | El proyecto se implementa inicialmente como piloto analítico. |
+R5 | Dependencia de la calidad de los datos | El desempeño de los modelos predictivos depende de la calidad de los datos históricos. | Datos incompletos o inconsistentes pueden afectar los resultados. |
 ---
 
 ## 🟧9. Riesgos del proyecto
