@@ -144,16 +144,20 @@ R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible pue
 
 ## 🟧10. Entregables del proyecto
 
-| Fase | Fecha |
-|-----|------|
-Inicio del proyecto | Marzo 2026 |
-Planeación | Marzo 2026 |
-Preparación de datos | Abril 2026 |
-Análisis de datos | Abril 2026 |
-Modelado predictivo | Mayo 2026 |
-Dashboard | Mayo 2026 |
-Entrega final | 1 junio 2026 |
+Los entregables corresponden a los productos, documentos y soluciones analíticas que se desarrollarán durante la ejecución del proyecto de analítica predictiva para la optimización logística del proceso de disposición de residuos.
 
+| ID | Entregable | Descripción | Formato | Responsable |
+|----|------------|-------------|---------|-------------|
+E1 | Acta de Constitución del Proyecto | Documento que formaliza el inicio del proyecto, sus objetivos, alcance y participantes principales. | Documento PDF | Director del Proyecto |
+E2 | Identificación de Stakeholders | Documento que describe los interesados del proyecto, su nivel de influencia y estrategias de gestión. | Documento Wiki | Director del Proyecto |
+E3 | Planificación del Proyecto | Definición del alcance, cronograma, supuestos, restricciones y matriz de riesgos. | Documento Wiki | Director del Proyecto |
+E4 | Análisis Exploratorio de Datos | Análisis descriptivo de los datos históricos del proceso de disposición de residuos. | Notebook / Informe | Analista de Datos |
+E5 | Dataset Analítico Preparado | Conjunto de datos limpio y estructurado para el análisis y modelado predictivo. | Archivo CSV / Dataset | Analista de Datos |
+E6 | Modelo Predictivo de Tiempos Operativos | Modelo de machine learning que permite predecir tiempos de operación en el relleno sanitario. | Código Python | Analista de Datos |
+E7 | Pipeline de Procesamiento de Datos | Proceso automatizado de extracción, limpieza y preparación de datos desde la base de datos MySQL. | Script Python | Analista de Datos |
+E8 | Dashboard Analítico | Panel interactivo para visualizar indicadores operativos y predicciones. | Power BI | Analista de Datos |
+E9 | Documentación Técnica del Proyecto | Documentación del sistema analítico, arquitectura de datos y procesos implementados. | Wiki del proyecto | Director del Proyecto |
+E10 | Informe Final del Proyecto | Documento que describe el desarrollo del proyecto, resultados obtenidos y conclusiones. | Documento PDF | Director del Proyecto |
 ---
 
 ## 🟧11. Estructura de trabajo (WBS)
