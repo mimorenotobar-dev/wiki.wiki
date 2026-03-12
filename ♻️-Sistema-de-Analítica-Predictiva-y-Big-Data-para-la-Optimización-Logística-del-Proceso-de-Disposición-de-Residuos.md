@@ -130,15 +130,19 @@ R5 | Dependencia de la calidad de los datos | El desempeño de los modelos predi
 
 ## 🟧9. Riesgos del proyecto
 
-| Fase | Fecha |
-|-----|------|
-Inicio del proyecto | Marzo 2026 |
-Planeación | Marzo 2026 |
-Preparación de datos | Abril 2026 |
-Análisis de datos | Abril 2026 |
-Modelado predictivo | Mayo 2026 |
-Dashboard | Mayo 2026 |
-Entrega final | 1 junio 2026 |
+## 🟧 Matriz de Riesgos del Proyecto
+
+La siguiente matriz identifica los principales riesgos asociados al desarrollo del sistema de analítica predictiva para la optimización logística del proceso de disposición de residuos.
+
+| ID | Riesgo | Descripción | Probabilidad | Impacto | Nivel de Riesgo | Estrategia de Mitigación |
+|----|-------|-------------|--------------|---------|-----------------|--------------------------|
+R1 | Datos incompletos o inconsistentes | La base de datos puede contener registros incompletos o errores en la captura de información. | Media | Alta | Alto | Realizar procesos de limpieza y validación de datos antes del análisis. |
+R2 | Acceso limitado a la base de datos | Cambios en permisos o políticas internas podrían limitar el acceso a los datos operativos. | Baja | Alta | Medio | Coordinar con el área de sistemas para asegurar permisos adecuados. |
+R3 | Baja calidad de los datos históricos | Los registros históricos pueden no contener suficientes variables para el análisis predictivo. | Media | Media | Medio | Identificar variables clave y complementar información cuando sea posible. |
+R4 | Retrasos en el desarrollo del proyecto | El tiempo disponible para el desarrollo del proyecto puede ser limitado. | Media | Media | Medio | Definir un cronograma claro y priorizar actividades críticas. |
+R5 | Dificultad en la interpretación de resultados | Los usuarios operativos pueden tener dificultad para interpretar los resultados analíticos. | Baja | Media | Bajo | Diseñar dashboards claros y realizar capacitación básica. |
+R6 | Cambios en el proceso operativo | Cambios en la operación del relleno sanitario pueden afectar los patrones analizados. | Baja | Media | Bajo | Ajustar periódicamente los modelos analíticos. |
+R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible puede limitar el procesamiento de datos. | Baja | Media | Bajo | Optimizar el uso de herramientas analíticas existentes. |
 
 ## 🟧10. Entregables del proyecto
 
