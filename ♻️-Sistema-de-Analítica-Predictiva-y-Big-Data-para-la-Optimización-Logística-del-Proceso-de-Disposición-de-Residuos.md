@@ -82,7 +82,21 @@ Miguel Marino Moreno Tobar | Dirección del Proyecto | Alto | Alto | Director de
 
 ---
 
-## 🟧7. Matriz de interesados
+## 🟧7. Plan de Comunicaciones
+
+El plan de comunicaciones define los mecanismos mediante los cuales se compartirá información sobre el avance del proyecto con los diferentes interesados.
+
+| Tipo de comunicación | Frecuencia | Medio | Responsable | Audiencia |
+|---------------------|-----------|------|-------------|-----------|
+Informe de avance del proyecto | Mensual | Documento / reunión | Director del Proyecto | Dirección EMVARIAS |
+Reuniones de seguimiento | Mensual | Reunión virtual o presencial | Director del Proyecto | Equipo del Proyecto |
+Reporte de resultados analíticos | Al finalizar cada fase | Presentación | Analista de Datos | Dirección Operativa |
+Actualización de documentación | Continua | Wiki del proyecto | Director del Proyecto | Equipo del Proyecto |
+Presentación final del proyecto | Final del proyecto | Presentación ejecutiva | Director del Proyecto | Dirección EMVARIAS |
+
+---
+
+## 🟧8. Matriz de interesados
 
 La matriz de interesados identifica las personas y áreas que tienen influencia o interés en el proyecto de analítica predictiva para la optimización logística del proceso de disposición de residuos.
 
