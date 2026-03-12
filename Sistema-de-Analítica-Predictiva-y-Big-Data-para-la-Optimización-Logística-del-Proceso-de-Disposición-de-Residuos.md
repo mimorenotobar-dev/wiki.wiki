@@ -138,23 +138,6 @@ E --> F[Dashboard Power BI]
 
 Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
-flowchart LR
-A[Base de Datos MySQL en la nube] --> B[Extracción SQL / Python]
-B --> C[Limpieza y procesamiento de datos]
-C --> D[Modelo predictivo XGBoost]
-D --> E[Dataset analítico]
-E --> F[Dashboard Power BI]
-```
-
-## 8.2 Pipeline de Datos
-
-```mermaid
-flowchart LR
-A[Extracción] --> B[Transformación]
-B --> C[Data Lake]
-C --> D[Data Warehouse]
-D --> E[Modelos Predictivos]
-E --> F[Visualización]
 ```
 
 ## 8.3 Modelo Predictivo (Python XGBoost)
