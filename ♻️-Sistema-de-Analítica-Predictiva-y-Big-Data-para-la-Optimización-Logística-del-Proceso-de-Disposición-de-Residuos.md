@@ -58,6 +58,51 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ---
 
+## 🟧6. Stakeholders
+
+
+
+---
+
+## 🟧7. Roles u-y responsabilidaes
+
+
+
+---
+
+## 🟧8. Supuestos y restricciones
+
+
+
+---
+
+## 🟧9. Riesgos del proyecto
+
+| Fase | Fecha |
+|-----|------|
+Inicio del proyecto | Marzo 2026 |
+Planeación | Marzo 2026 |
+Preparación de datos | Abril 2026 |
+Análisis de datos | Abril 2026 |
+Modelado predictivo | Mayo 2026 |
+Dashboard | Mayo 2026 |
+Entrega final | 1 junio 2026 |
+
+## 🟧10. Entregables del proyecto
+
+| Fase | Fecha |
+|-----|------|
+Inicio del proyecto | Marzo 2026 |
+Planeación | Marzo 2026 |
+Preparación de datos | Abril 2026 |
+Análisis de datos | Abril 2026 |
+Modelado predictivo | Mayo 2026 |
+Dashboard | Mayo 2026 |
+Entrega final | 1 junio 2026 |
+
+---
+---
+
 ## 🟧6. Cronograma
 
 | Fase | Fecha |
