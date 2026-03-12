@@ -15,6 +15,11 @@
 ### Propósito
 Implementar un sistema de analítica de datos y analítica predictiva para optimizar los tiempos logísticos del proceso de recolección, transporte y disposición final de residuos.
 
+## 📄 Documento Oficial del Acta de Constitución
+
+El documento formal del Acta de Constitución del proyecto puede consultarse en el siguiente enlace:
+
+👉 [Descargar Acta de Constitución del Proyecto](https://github.com/mimorenotobar-dev/TU-REPOSITORIO/blob/main/docs/acta_constitucion.pdf)
 ---
 
 ## 🟧2. Justificación
