@@ -1,4 +1,4 @@
-# 📊 Proyecto Analítica de Residuos
+# ♻️ Sistema de Analítica Predictiva y Big Data para la Optimización Logística del Proceso de Disposición de Residuos
 
 ## Información General
 
