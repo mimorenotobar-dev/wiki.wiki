@@ -88,13 +88,12 @@ Entrega final | 1 junio 2026 |
 
 ## 8.1. Arquitectura Big Data
 
-```mermaid
 flowchart LR
-A[Fuentes de Datos] --> B[ETL]
-B --> C[Data Lake]
-C --> D[Data Warehouse]
-D --> E[Machine Learning]
-E --> F[Dashboards]
+A[Base de Datos MySQL en la nube] --> B[Extracción SQL / Python]
+B --> C[Limpieza y procesamiento de datos]
+C --> D[Modelo predictivo XGBoost]
+D --> E[Dataset analítico]
+E --> F[Dashboard Power BI]
 ```
 
 ## 8.2 Pipeline de Datos
