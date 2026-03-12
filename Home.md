@@ -32,7 +32,7 @@ La analítica de datos permitirá:
 
 ## 3. Objetivo General
 
-Optimizar los tiempos logísticos del proceso de disposición de residuos mediante analítica de datos y modelos predictivos.
+Desarrollar una plataforma de analítica de datos y modelos predictivos que permita optimizar los tiempos operativos del proceso de disposición de residuos en el relleno sanitario.
 
 ---
 
@@ -80,15 +80,13 @@ Entrega final | 1 junio 2026 |
 - Mejor gestión logística
 - Identificación de cuellos de botella
 - Toma de decisiones basada en datos
+- Mayor eficiencia operativa
 
 ---
 
-## 8. Conclusión
+## 8. Diseño de la Solución Analítica
 
-El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
-
-
-## Arquitectura Big Data
+## 8.1. Arquitectura Big Data
 
 ```mermaid
 flowchart LR
@@ -99,7 +97,7 @@ D --> E[Machine Learning]
 E --> F[Dashboards]
 ```
 
-## Modelo Dimensional
+## 8.2 Modelo Dimensional
 
 Fact:
 - FACT_DISPOSICION_RESIDUOS
@@ -110,7 +108,7 @@ Dimensiones:
 - DIM_PRESTADOR
 - DIM_TIEMPO
 
-## Pipeline de Datos
+## 8.3 Pipeline de Datos
 
 ```mermaid
 flowchart LR
@@ -121,7 +119,7 @@ D --> E[Modelos Predictivos]
 E --> F[Visualización]
 ```
 
-## Modelo Predictivo (Python XGBoost)
+## 8.4 Modelo Predictivo (Python XGBoost)
 
 ```python
 import pandas as pd
@@ -141,13 +139,25 @@ model.fit(X_train,y_train)
 pred = model.predict(X_test)
 ```
 
-## Diseño del Dashboard
+## 8.5 Diseño del Dashboard
 
 - Operación diaria
 - Congestión por horario
 - Predicción de tiempos
-- Toneladas transportadas
+- Tendencias históricas
+- Monitoreo en tiempo real
+- Indicadores estratégicos
+- Impacto ambiental
 
-## Optimización Logística
+## 8.6 Optimización Logística
 
 Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
+
+
+
+--
+## 9. Conclusión
+
+El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
+
+
