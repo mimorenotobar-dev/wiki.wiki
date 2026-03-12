@@ -6,19 +6,9 @@
 **Ubicación:** Relleno Sanitario La Pradera – Donmatías, Antioquia, Colombia
 ---
 
-
-# Sistema de Analítica Predictiva para la Optimización Logística del Proceso de Disposición de Residuos
-
-**Autor:** Miguel Moreno Tobar  
-**Organización:** Empresas Varias de Medellín (EMVARIAS E.S.P.)  
-**Ubicación:** Relleno Sanitario La Pradera – Donmatías, Antioquia, Colombia  
-**Fecha:** March 11, 2026
-
----
-
 ## 1. Acta de Constitución del Proyecto
 
-**Inicio:** 11 marzo 2026  
+**Inicio:** 1 junio 2025  
 **Finalización:** 1 junio 2026  
 
 **Patrocinador:** Proceso de Disposición Final – EMVARIAS  
