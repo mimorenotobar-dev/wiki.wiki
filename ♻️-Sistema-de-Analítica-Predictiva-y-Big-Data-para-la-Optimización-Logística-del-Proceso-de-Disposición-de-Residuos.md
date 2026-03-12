@@ -162,8 +162,6 @@ E10 | Informe Final del Proyecto | Documento que describe el desarrollo del proy
 
 ## 🟧11. Estructura de trabajo (WBS)
 
-## 🟧 Estructura de Desglose del Trabajo (WBS)
-
 La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planificar, ejecutar y controlar las actividades necesarias para implementar el sistema de analítica predictiva del proceso de disposición de residuos.
 
 | Nivel | Código | Paquete de Trabajo | Descripción |
