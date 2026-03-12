@@ -204,8 +204,6 @@ La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planific
 
 ## 🟧12. Cronograma
 
-## 🟧 Cronograma del Proyecto
-
 El proyecto se desarrollará durante un periodo de doce meses comprendido entre el **1 de junio de 2025 y el 1 de junio de 2026**, siguiendo las fases de gestión de proyectos: inicio, planificación, análisis, desarrollo, implementación y cierre.
 
 | Fase | Actividad | Inicio | Fin | Duración | Responsable | Stakeholders |
