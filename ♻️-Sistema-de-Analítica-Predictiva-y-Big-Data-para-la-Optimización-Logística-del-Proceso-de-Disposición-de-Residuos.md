@@ -65,6 +65,22 @@ Desarrollar una plataforma de analítica de datos y modelos predictivos que perm
 
 ## 🟧6. Stakeholders
 
+## 🟧 Matriz de Stakeholders
+
+La siguiente matriz identifica los principales interesados del proyecto, su nivel de poder, su nivel de interés y la estrategia de gestión que se aplicará durante el desarrollo del sistema de analítica predictiva.
+
+| Stakeholder | Tipo | Poder | Interés | Rol en el Proyecto | Estrategia de Gestión |
+|-------------|------|------|--------|-------------------|----------------------|
+Proceso de Disposición Final – EMVARIAS | Estratégico | Alto | Alto | Patrocinador del proyecto | Gestionar de cerca y mantener informado |
+Gerencia de Operaciones | Estratégico | Alto | Alto | Dirección operativa | Participación activa en decisiones |
+Área de Operaciones del Relleno | Operativo | Alto | Alto | Usuarios principales del sistema | Involucrar en pruebas y validación |
+Supervisores del relleno sanitario | Operativo | Medio | Alto | Seguimiento de la operación diaria | Mantener comunicación permanente |
+Operadores de báscula | Operativo | Medio | Medio | Registro de datos operativos | Capacitación y adopción del sistema |
+Área de Sistemas de Información | Tecnológico | Alto | Alto | Soporte tecnológico | Coordinación técnica del proyecto |
+Administradores de base de datos | Tecnológico | Medio | Alto | Gestión de la base de datos MySQL | Soporte en extracción de datos |
+Prestadores de servicio de aseo | Externo | Medio | Medio | Proveedores de datos operativos | Mantener informados |
+Autoridades ambientales | Regulador | Alto | Medio | Supervisión ambiental | Cumplimiento normativo |
+Miguel Moreno Tobar | Dirección del Proyecto | Alto | Alto | Director del proyecto y analista de datos | Coordinación general |
 
 
 ---
