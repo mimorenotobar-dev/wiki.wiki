@@ -85,7 +85,19 @@ Miguel Marino Moreno Tobar | Dirección del Proyecto | Alto | Alto | Director de
 
 ## 🟧7. Roles y responsabilidaes
 
+La siguiente tabla describe los roles involucrados en el proyecto, sus principales responsabilidades y su nivel de participación dentro del desarrollo del sistema de analítica de datos y analítica predictiva.
 
+| Rol | Responsable | Área / Entidad | Responsabilidades Principales | Nivel de Participación |
+|----|----|----|----|----|
+Patrocinador del Proyecto | Proceso de Disposición Final | EMVARIAS | Aprobar el proyecto, facilitar recursos, validar resultados estratégicos | Alto |
+Director del Proyecto | Miguel Moreno Tobar | Sistemas de Información | Planificar, coordinar y supervisar la ejecución del proyecto | Alto |
+Analista de Datos | Equipo de Analítica | Sistemas de Información | Procesamiento, análisis de datos y desarrollo de modelos predictivos | Alto |
+Administrador de Base de Datos | Equipo de TI | Sistemas de Información | Gestión y acceso a la base de datos MySQL, soporte en extracción de datos | Medio |
+Área de Operaciones | Supervisores del relleno | Operaciones | Proveer información operativa y validar resultados del análisis | Alto |
+Operadores de Báscula | Personal operativo | Operaciones | Registrar información de ingreso de vehículos y toneladas | Medio |
+Usuarios del Dashboard | Área de Operaciones | EMVARIAS | Utilizar el sistema de visualización para monitorear la operación | Alto |
+Prestadores de Servicio | Empresas de recolección | Externos | Transporte de residuos y generación de datos operativos | Medio |
+Autoridades Ambientales | Entidades regulatorias | Gobierno | Supervisión del cumplimiento ambiental del proceso | Bajo |
 
 ---
 
