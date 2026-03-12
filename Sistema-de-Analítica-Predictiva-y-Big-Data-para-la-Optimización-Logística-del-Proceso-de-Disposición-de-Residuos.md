@@ -1,12 +1,12 @@
 
-# Sistema de Analítica Predictiva y Big Data para la Optimización Logística del Proceso de Disposición de Residuos
+# ♻️ Sistema de Analítica Predictiva y Big Data para la Optimización Logística del Proceso de Disposición de Residuos
 
 **Autor:** Miguel Moreno Tobar  
 **Organización:** Empresas Varias de Medellín (EMVARIAS E.S.P.)  
 **Ubicación:** Relleno Sanitario La Pradera – Donmatías, Antioquia, Colombia
 ---
 
-## 1. Acta de Constitución del Proyecto
+## 🟧 1. Acta de Constitución del Proyecto
 
 **Inicio:** 1 junio 2025  
 **Finalización:** 1 junio 2026  
@@ -19,7 +19,7 @@ Implementar un sistema de analítica de datos y analítica predictiva para optim
 
 ---
 
-## 2. Justificación
+## 🟧2. Justificación
 
 La operación del relleno sanitario involucra múltiples variables operativas como vehículos, prestadores, toneladas transportadas y horarios de ingreso.
 
@@ -30,7 +30,7 @@ La analítica de datos permitirá:
 
 ---
 
-## 3. Objetivo General
+## 🟧3. Objetivo General
 
 Desarrollar una plataforma de analítica de datos y modelos predictivos que permita optimizar los tiempos operativos del proceso de disposición de residuos en el relleno sanitario.
 
