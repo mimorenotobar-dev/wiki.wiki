@@ -19,7 +19,7 @@ Implementar un sistema de analítica de datos y analítica predictiva para optim
 
 El documento formal del Acta de Constitución del proyecto puede consultarse en el siguiente enlace:
 
-👉 [Descargar Acta de Constitución del Proyecto](https://github.com/mimorenotobar-dev/docs/Gerencia de Proyectos - Lectura Momento 1.pdf)
+👉 [Descargar Acta de Constitución del Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/4ad561b3d3b3053b3d02b8acc4f485ee8e181dbf/Gerencia%20de%20Proyectos%20-%20Lectura%20Momento%201.pdf)
 ---
 
 ## 🟧2. Justificación
