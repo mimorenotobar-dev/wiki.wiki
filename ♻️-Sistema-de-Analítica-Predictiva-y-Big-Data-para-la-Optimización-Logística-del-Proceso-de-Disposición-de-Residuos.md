@@ -130,8 +130,6 @@ R5 | Dependencia de la calidad de los datos | El desempeño de los modelos predi
 
 ## 🟧9. Riesgos del proyecto
 
-## 🟧 Matriz de Riesgos del Proyecto
-
 La siguiente matriz identifica los principales riesgos asociados al desarrollo del sistema de analítica predictiva para la optimización logística del proceso de disposición de residuos.
 
 | ID | Riesgo | Descripción | Probabilidad | Impacto | Nivel de Riesgo | Estrategia de Mitigación |
