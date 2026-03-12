@@ -110,7 +110,7 @@ Prestadores de recolección | Usuarios indirectos | Medio | Bajo | Compartir inf
 Equipo de Analítica | Desarrollo del proyecto | Alto | Medio | Participación directa en el desarrollo del proyecto |
 ---
 
-## 🟧8. Roles y responsabilidaes
+## 🟧9. Roles y responsabilidaes
 
 La siguiente tabla describe los roles involucrados en el proyecto, sus principales responsabilidades y su nivel de participación dentro del desarrollo del sistema de analítica de datos y analítica predictiva.
 
@@ -129,9 +129,9 @@ Autoridades Ambientales | Entidades regulatorias | Gobierno | Supervisión del c
 ---
 
 
-## 🟧9. Supuestos y restricciones
+## 🟧10. Supuestos y restricciones
 
-### 8.1. Supuestos del Proyecto
+### 10.1. Supuestos del Proyecto
 
 Los supuestos representan condiciones que se consideran verdaderas para la planificación y ejecución del proyecto.
 
@@ -143,7 +143,7 @@ S3 | Calidad de los datos | Los registros operativos contienen información conf
 S4 | Disponibilidad de herramientas analíticas | Se cuenta con herramientas como Python y Power BI para el desarrollo del proyecto. | Permite implementar modelos predictivos y visualizaciones. |
 S5 | Apoyo institucional | Se espera apoyo del área de operaciones y sistemas de información para el acceso y validación de datos. | Facilita la implementación y validación del proyecto. |
 
-### 8.2. Restricciones del Proyecto
+### 10.2. Restricciones del Proyecto
 
 Las restricciones representan limitaciones que pueden afectar la ejecución del proyecto.
 
@@ -156,7 +156,7 @@ R4 | Integración con sistemas empresariales | El sistema analítico no se integ
 R5 | Dependencia de la calidad de los datos | El desempeño de los modelos predictivos depende de la calidad de los datos históricos. | Datos incompletos o inconsistentes pueden afectar los resultados. |
 ---
 
-## 🟧9. Riesgos del proyecto
+## 🟧11. Riesgos del proyecto
 
 La siguiente matriz identifica los principales riesgos asociados al desarrollo del sistema de analítica predictiva para la optimización logística del proceso de disposición de residuos.
 
@@ -170,7 +170,22 @@ R5 | Dificultad en la interpretación de resultados | Los usuarios operativos pu
 R6 | Cambios en el proceso operativo | Cambios en la operación del relleno sanitario pueden afectar los patrones analizados. | Baja | Media | Bajo | Ajustar periódicamente los modelos analíticos. |
 R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible puede limitar el procesamiento de datos. | Baja | Media | Bajo | Optimizar el uso de herramientas analíticas existentes. |
 
-## 🟧10. Entregables del proyecto
+---
+## 🟧12. Presupuesto del Proyecto
+
+El proyecto se desarrolla aprovechando la infraestructura tecnológica existente de la organización, principalmente la base de datos MySQL en la nube y herramientas de analítica de datos.
+
+| Concepto | Descripción | Costo estimado |
+|---------|-------------|---------------|
+Horas de analista de datos | Preparación de datos, análisis y modelado predictivo | 12 meses de dedicación parcial |
+Desarrollo de dashboard | Construcción de visualizaciones en Power BI | Incluido en licencias institucionales |
+Infraestructura tecnológica | Base de datos MySQL en la nube | Infraestructura existente |
+Herramientas de analítica | Python, librerías de machine learning | Software libre |
+Documentación del proyecto | Elaboración de informes y documentación | Incluido en actividades del proyecto |
+
+**Costo estimado del proyecto:** Bajo, debido al uso de infraestructura y herramientas existentes.
+---
+## 🟧13. Entregables del proyecto
 
 Los entregables corresponden a los productos, documentos y soluciones analíticas que se desarrollarán durante la ejecución del proyecto de analítica predictiva para la optimización logística del proceso de disposición de residuos.
 
@@ -188,7 +203,7 @@ E9 | Documentación Técnica del Proyecto | Documentación del sistema analític
 E10 | Informe Final del Proyecto | Documento que describe el desarrollo del proyecto, resultados obtenidos y conclusiones. | Documento PDF | Director del Proyecto |
 ---
 
-## 🟧11. Estructura de trabajo (WBS)
+## 🟧14. Estructura de trabajo (WBS)
 
 La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planificar, ejecutar y controlar las actividades necesarias para implementar el sistema de analítica predictiva del proceso de disposición de residuos.
 
@@ -228,7 +243,7 @@ La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planific
 
 ---
 
-## 🟧12. Cronograma
+## 🟧15. Cronograma
 
 El proyecto se desarrollará durante un periodo de doce meses comprendido entre el **1 de junio de 2025 y el 1 de junio de 2026**, siguiendo las fases de gestión de proyectos: inicio, planificación, análisis, desarrollo, implementación y cierre.
 
@@ -257,7 +272,7 @@ Cierre | Presentación de resultados | Semana 53 | Semana 54 | 1 semana | Direct
 
 ---
 
-## 🟧13. Beneficios Esperados
+## 🟧16. Beneficios Esperados
 
 - Optimización de tiempos operativos
 - Mejor gestión logística
@@ -267,9 +282,9 @@ Cierre | Presentación de resultados | Semana 53 | Semana 54 | 1 semana | Direct
 
 ---
 
-## 🟧14. Diseño de la Solución Analítica
+## 🟧17. Diseño de la Solución Analítica
 
-## 14.1. ## Arquitectura del Sistema de Analítica
+## 17.1. ## Arquitectura del Sistema de Analítica
 
 La arquitectura del sistema propuesto se basa en una integración directa entre la base de datos operacional del proceso de disposición de residuos y herramientas de analítica de datos.
 
@@ -277,37 +292,37 @@ Dado que la información operativa se encuentra almacenada en una base de datos 
 
 La arquitectura propuesta se compone de los siguientes componentes:
 
-14.2. **Base de Datos Operacional**
+17.2. **Base de Datos Operacional**
    - Motor de base de datos: MySQL
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
-14.3. **Extracción de Datos**
+17.3. **Extracción de Datos**
    - Conexión directa a la base de datos mediante consultas SQL.
    - Herramientas utilizadas: Python y librerías de conexión a MySQL.
 
-14.4. **Procesamiento y Preparación de Datos**
+17.4. **Procesamiento y Preparación de Datos**
    - Limpieza, transformación y preparación de los datos.
    - Herramientas utilizadas:
      - Pandas
      - NumPy
      - SQL
 
-14.5. **Analítica y Modelos Predictivos**
+17.5. **Analítica y Modelos Predictivos**
    - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
    - Algoritmos utilizados:
      - XGBoost
      - Random Forest
      - Modelos de regresión
 
-14.6. **Generación de Dataset Analítico**
+17.6. **Generación de Dataset Analítico**
    - Creación de conjuntos de datos preparados para análisis y visualización.
 
-14.7. **Visualización y Dashboard**
+17.7. **Visualización y Dashboard**
    - Implementación de dashboards interactivos para el monitoreo de la operación.
    - Herramienta utilizada: Power BI.
 
-14.8. ### Flujo de la Arquitectura
+17.8. ### Flujo de la Arquitectura
 
 ```mermaid
 flowchart LR
@@ -321,7 +336,7 @@ E --> F[Dashboard Power BI]
 
 Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
-## 14.9. Modelo Predictivo (Python XGBoost)
+## 17.9. Modelo Predictivo (Python XGBoost)
 
 ```python
 import pandas as pd
@@ -341,7 +356,7 @@ model.fit(X_train,y_train)
 pred = model.predict(X_test)
 ```
 
-## 14.10. Diseño del Dashboard
+## 17.10. Diseño del Dashboard
 
 - Operación diaria
 - Congestión por horario
@@ -351,14 +366,12 @@ pred = model.predict(X_test)
 - Indicadores estratégicos
 - Impacto ambiental
 
-## 🟧15. Optimización Logística
+## 🟧18. Optimización Logística
 
 Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
 
-
-
 --
-## 🟧16. Conclusión
+## 🟧19. Conclusión
 
 El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
 
