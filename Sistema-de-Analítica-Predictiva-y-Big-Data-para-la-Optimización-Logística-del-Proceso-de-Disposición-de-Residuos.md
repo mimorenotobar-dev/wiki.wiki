@@ -97,18 +97,7 @@ D --> E[Machine Learning]
 E --> F[Dashboards]
 ```
 
-## 8.2 Modelo Dimensional
-
-Fact:
-- FACT_DISPOSICION_RESIDUOS
-
-Dimensiones:
-- DIM_FECHA
-- DIM_VEHICULO
-- DIM_PRESTADOR
-- DIM_TIEMPO
-
-## 8.3 Pipeline de Datos
+## 8.2 Pipeline de Datos
 
 ```mermaid
 flowchart LR
@@ -119,7 +108,7 @@ D --> E[Modelos Predictivos]
 E --> F[Visualización]
 ```
 
-## 8.4 Modelo Predictivo (Python XGBoost)
+## 8.3 Modelo Predictivo (Python XGBoost)
 
 ```python
 import pandas as pd
@@ -139,7 +128,7 @@ model.fit(X_train,y_train)
 pred = model.predict(X_test)
 ```
 
-## 8.5 Diseño del Dashboard
+## 8.4 Diseño del Dashboard
 
 - Operación diaria
 - Congestión por horario
@@ -149,7 +138,7 @@ pred = model.predict(X_test)
 - Indicadores estratégicos
 - Impacto ambiental
 
-## 8.6 Optimización Logística
+## 8.5 Optimización Logística
 
 Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
 
