@@ -208,6 +208,8 @@ E10 | Informe Final del Proyecto | Documento que describe el desarrollo del proy
 
 La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planificar, ejecutar y controlar las actividades necesarias para implementar el sistema de analítica predictiva del proceso de disposición de residuos.
 
+![WBS Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/main/images/wbs.png)
+
 | Nivel | Código | Paquete de Trabajo | Descripción |
 |------|------|--------------------|-------------|
 1 | 1.0 | Proyecto de Analítica Predictiva EMVARIAS | Implementación de sistema analítico para optimización logística |
