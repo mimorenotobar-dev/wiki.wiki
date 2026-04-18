@@ -284,15 +284,16 @@ Se utilizó como base el cronograma del proyecto, permitiendo calcular el costo 
 
 Este enfoque garantiza una estimación realista y alineada con las necesidades técnicas y operativas del proyecto.
 
+### 12.7 Visualización del Presupuesto
 
-
-| Concepto | Descripción | Costo estimado |
-|---------|-------------|---------------|
-Horas de analista de datos | Preparación de datos, análisis y modelado predictivo | 12 meses de dedicación parcial |
-Desarrollo de dashboard | Construcción de visualizaciones en Power BI | Incluido en licencias institucionales |
-Infraestructura tecnológica | Base de datos MySQL en la nube | Infraestructura existente |
-Herramientas de analítica | Python, librerías de machine learning | Software libre |
-Documentación del proyecto | Elaboración de informes y documentación | Incluido en actividades del proyecto |
+```mermaid
+pie title Distribución del Presupuesto
+    "Recursos Humanos" : 127000000
+    "Infraestructura" : 8400000
+    "Software" : 1800000
+    "Operativos" : 3000000
+    "Indirectos" : 5000000
+    "Contingencia" : 14520000
 
 **Costo estimado del proyecto:** Bajo, debido al uso de infraestructura y herramientas existentes.
 ---
