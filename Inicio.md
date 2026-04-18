@@ -178,6 +178,33 @@ R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible pue
 
 El proyecto se desarrolla aprovechando la infraestructura tecnológica existente de la organización, principalmente la base de datos MySQL en la nube y herramientas de analítica de datos.
 
+```markdown
+```mermaid
+graph TD
+    A[Presupuesto Total<br>$159.720.000] --> B[Recursos Humanos]
+    A --> C[Infraestructura]
+    A --> D[Software]
+    A --> E[Operativos]
+    A --> F[Indirectos]
+    A --> G[Contingencia]
+
+    B --> B1[Director Proyecto]
+    B --> B2[Analista Datos]
+    B --> B3[Científico Datos]
+    B --> B4[Analista BI]
+
+    C --> C1[Azure Data Factory]
+    C --> C2[Azure SQL Database]
+    C --> C3[Azure Storage]
+
+    D --> D1[Power BI]
+    D --> D2[Herramientas]
+
+    E --> E1[Internet]
+    E --> E2[Energía]
+
+    G --> G1[10% Riesgos]
+
 | Concepto | Descripción | Costo estimado |
 |---------|-------------|---------------|
 Horas de analista de datos | Preparación de datos, análisis y modelado predictivo | 12 meses de dedicación parcial |
