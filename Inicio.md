@@ -250,29 +250,6 @@ El proyecto se desarrollará durante un periodo de doce meses comprendido entre 
 
 ![Gantt Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/main/images/gantt.png)
 
-| Fase | Actividad | Inicio | Fin | Duración | Responsable | Stakeholders |
-|-----|-----------|------|------|------|------|------|
-Inicio | Elaboración del Acta de Constitución | Semana 1 | Semana 2 | 2 semanas | Director del Proyecto | Patrocinador |
-Inicio | Identificación de Stakeholders | Semana 2 | Semana 3 | 2 semanas | Director del Proyecto | Dirección EMVARIAS |
-Planificación | Definición de alcance del proyecto | Semana 3 | Semana 4 | 2 semanas | Director del Proyecto | Equipo del Proyecto |
-Planificación | Elaboración del cronograma | Semana 4 | Semana 5 | 1 semana | Director del Proyecto | Equipo del Proyecto |
-Planificación | Identificación de riesgos | Semana 5 | Semana 6 | 1 semana | Director del Proyecto | Equipo del Proyecto |
-Planificación | Definición de supuestos y restricciones | Semana 6 | Semana 7 | 1 semana | Director del Proyecto | Equipo del Proyecto |
-Datos | Conexión a base de datos MySQL | Semana 8 | Semana 10 | 3 semanas | Analista de Datos | Área TI |
-Datos | Extracción de datos históricos | Semana 10 | Semana 14 | 4 semanas | Analista de Datos | Área TI |
-Datos | Limpieza y transformación de datos | Semana 14 | Semana 20 | 6 semanas | Analista de Datos | Equipo de Datos |
-Análisis | Análisis exploratorio de datos | Semana 20 | Semana 26 | 6 semanas | Analista de Datos | Equipo del Proyecto |
-Análisis | Identificación de patrones operativos | Semana 26 | Semana 30 | 4 semanas | Analista de Datos | Dirección Operativa |
-Modelado | Selección de variables | Semana 30 | Semana 32 | 2 semanas | Científico de Datos | Equipo de Datos |
-Modelado | Entrenamiento del modelo predictivo | Semana 32 | Semana 38 | 6 semanas | Científico de Datos | Equipo de Datos |
-Modelado | Evaluación y validación del modelo | Semana 38 | Semana 42 | 4 semanas | Científico de Datos | Dirección Operativa |
-Dashboard | Diseño de indicadores (KPIs) | Semana 42 | Semana 44 | 2 semanas | Analista BI | Dirección Operativa |
-Dashboard | Desarrollo del dashboard en Power BI | Semana 44 | Semana 48 | 4 semanas | Analista BI | Dirección Operativa |
-Dashboard | Validación del dashboard | Semana 48 | Semana 50 | 2 semanas | Analista BI | Usuarios finales |
-Documentación | Documentación técnica del sistema | Semana 50 | Semana 52 | 3 semanas | Director del Proyecto | Equipo del Proyecto |
-Cierre | Elaboración del informe final | Semana 52 | Semana 53 | 2 semanas | Director del Proyecto | Patrocinador |
-Cierre | Presentación de resultados | Semana 53 | Semana 54 | 1 semana | Director del Proyecto | Dirección EMVARIAS |
-
 ---
 
 ## 🟧16. Beneficios Esperados
