@@ -178,9 +178,7 @@ R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible pue
 
 El proyecto se desarrolla aprovechando la infraestructura tecnológica existente de la organización, principalmente la base de datos MySQL en la nube y herramientas de analítica de datos.
 
-## 16. Presupuesto del Proyecto
-
-### 16.1 Estructura de Costos
+### 12.1 Estructura de Costos
 
 El presupuesto del proyecto se ha estimado con base en los recursos humanos, la infraestructura tecnológica, las herramientas de software y los costos operativos necesarios para la implementación del sistema de analítica predictiva en EMVARIAS.
 
@@ -237,7 +235,7 @@ El presupuesto del proyecto se ha estimado con base en los recursos humanos, la 
 
 ---
 
-### 16.2 Resumen General del Presupuesto
+### 12.2 Resumen General del Presupuesto
 
 | Categoría | Costo |
 |----------|------|
@@ -250,7 +248,7 @@ El presupuesto del proyecto se ha estimado con base en los recursos humanos, la 
 
 ---
 
-### 16.3 Reserva de Contingencia
+### 12.3 Reserva de Contingencia
 
 Se establece una reserva del 10% del costo total para cubrir riesgos asociados a la calidad de los datos, retrasos en la integración, ajustes del modelo predictivo y posibles incrementos en los costos de infraestructura en la nube.
 
@@ -258,13 +256,13 @@ Se establece una reserva del 10% del costo total para cubrir riesgos asociados a
 
 ---
 
-### 16.4 Costo Total del Proyecto
+### 12.4 Costo Total del Proyecto
 
 **Costo Total = $145.200.000 + $14.520.000 = $159.720.000 COP**
 
 ---
 
-### 16.5 Costos por Fase del Proyecto
+### 12.5 Costos por Fase del Proyecto
 
 | Fase | Costo estimado |
 |------|---------------|
@@ -278,7 +276,7 @@ Se establece una reserva del 10% del costo total para cubrir riesgos asociados a
 
 ---
 
-### 16.6 Justificación del Presupuesto
+### 12.6 Justificación del Presupuesto
 
 El presupuesto del proyecto fue estimado considerando el tiempo de dedicación de los recursos humanos involucrados, así como los costos asociados al uso de infraestructura en la nube, herramientas de analítica de datos y gastos operativos.  
 
