@@ -284,16 +284,6 @@ Se utilizó como base el cronograma del proyecto, permitiendo calcular el costo 
 
 Este enfoque garantiza una estimación realista y alineada con las necesidades técnicas y operativas del proyecto.
 
-### 12.7 Visualización del Presupuesto
-
-pie title Distribucion del Presupuesto Proyecto EMVARIAS
-    "Recursos Humanos" : 127000000
-    "Infraestructura" : 8400000
-    "Software" : 1800000
-    "Operativos" : 3000000
-    "Indirectos" : 5000000
-    "Contingencia" : 14520000
-
 **Costo estimado del proyecto:** Bajo, debido al uso de infraestructura y herramientas existentes.
 ---
 ## 🟧13. Entregables del proyecto
