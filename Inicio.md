@@ -178,8 +178,6 @@ R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible pue
 
 El proyecto se desarrolla aprovechando la infraestructura tecnológica existente de la organización, principalmente la base de datos MySQL en la nube y herramientas de analítica de datos.
 
-```markdown
-```mermaid
 graph TD
     A[Presupuesto Total<br>$159.720.000] --> B[Recursos Humanos]
     A --> C[Infraestructura]
