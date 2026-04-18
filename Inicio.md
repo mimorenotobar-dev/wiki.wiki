@@ -248,6 +248,8 @@ La WBS organiza el proyecto en fases y paquetes de trabajo que permiten planific
 
 El proyecto se desarrollará durante un periodo de doce meses comprendido entre el **1 de junio de 2025 y el 1 de junio de 2026**, siguiendo las fases de gestión de proyectos: inicio, planificación, análisis, desarrollo, implementación y cierre.
 
+![Gantt Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/main/images/gantt.png)
+
 | Fase | Actividad | Inicio | Fin | Duración | Responsable | Stakeholders |
 |-----|-----------|------|------|------|------|------|
 Inicio | Elaboración del Acta de Constitución | Semana 1 | Semana 2 | 2 semanas | Director del Proyecto | Patrocinador |
