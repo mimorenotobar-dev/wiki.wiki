@@ -178,30 +178,115 @@ R7 | Limitaciones tecnológicas | La infraestructura tecnológica disponible pue
 
 El proyecto se desarrolla aprovechando la infraestructura tecnológica existente de la organización, principalmente la base de datos MySQL en la nube y herramientas de analítica de datos.
 
-graph TD
-    A[Presupuesto Total<br>$159.720.000] --> B[Recursos Humanos]
-    A --> C[Infraestructura]
-    A --> D[Software]
-    A --> E[Operativos]
-    A --> F[Indirectos]
-    A --> G[Contingencia]
+## 16. Presupuesto del Proyecto
 
-    B --> B1[Director Proyecto]
-    B --> B2[Analista Datos]
-    B --> B3[Científico Datos]
-    B --> B4[Analista BI]
+### 16.1 Estructura de Costos
 
-    C --> C1[Azure Data Factory]
-    C --> C2[Azure SQL Database]
-    C --> C3[Azure Storage]
+El presupuesto del proyecto se ha estimado con base en los recursos humanos, la infraestructura tecnológica, las herramientas de software y los costos operativos necesarios para la implementación del sistema de analítica predictiva en EMVARIAS.
 
-    D --> D1[Power BI]
-    D --> D2[Herramientas]
+---
 
-    E --> E1[Internet]
-    E --> E2[Energía]
+#### 🔹 Costos de Recursos Humanos
 
-    G --> G1[10% Riesgos]
+| Rol | Tarifa mensual (COP) | Duración (meses) | Costo total (COP) |
+|-----|---------------------|------------------|-------------------|
+| Director del Proyecto | $6.000.000 | 6 | $36.000.000 |
+| Analista de Datos | $4.500.000 | 8 | $36.000.000 |
+| Científico de Datos | $6.500.000 | 6 | $39.000.000 |
+| Analista BI | $4.000.000 | 4 | $16.000.000 |
+| **Total Recursos Humanos** |  |  | **$127.000.000** |
+
+---
+
+#### 🔹 Costos de Infraestructura Tecnológica
+
+| Servicio | Descripción | Costo mensual | Meses | Total |
+|----------|------------|--------------|-------|-------|
+| Azure Data Factory | Integración de datos | $300.000 | 12 | $3.600.000 |
+| Azure SQL Database | Almacenamiento de datos | $250.000 | 12 | $3.000.000 |
+| Azure Storage | Archivos y datasets | $150.000 | 12 | $1.800.000 |
+| **Total Infraestructura** |  |  |  | **$8.400.000** |
+
+---
+
+#### 🔹 Costos de Software
+
+| Herramienta | Descripción | Costo mensual | Meses | Total |
+|-------------|------------|--------------|-------|-------|
+| Power BI Pro | Visualización de datos | $50.000 | 12 | $600.000 |
+| Herramientas adicionales | Librerías y entornos | $100.000 | 12 | $1.200.000 |
+| **Total Software** |  |  |  | **$1.800.000** |
+
+---
+
+#### 🔹 Costos Operativos
+
+| Concepto | Costo mensual | Meses | Total |
+|----------|--------------|-------|-------|
+| Internet | $100.000 | 12 | $1.200.000 |
+| Energía | $150.000 | 12 | $1.800.000 |
+| **Total Operativos** |  |  | **$3.000.000** |
+
+---
+
+#### 🔹 Costos Indirectos
+
+| Concepto | Total |
+|----------|------|
+| Administración y gestión | $5.000.000 |
+
+---
+
+### 16.2 Resumen General del Presupuesto
+
+| Categoría | Costo |
+|----------|------|
+| Recursos Humanos | $127.000.000 |
+| Infraestructura | $8.400.000 |
+| Software | $1.800.000 |
+| Operativos | $3.000.000 |
+| Indirectos | $5.000.000 |
+| **Subtotal** | **$145.200.000** |
+
+---
+
+### 16.3 Reserva de Contingencia
+
+Se establece una reserva del 10% del costo total para cubrir riesgos asociados a la calidad de los datos, retrasos en la integración, ajustes del modelo predictivo y posibles incrementos en los costos de infraestructura en la nube.
+
+**Contingencia (10%) = $14.520.000**
+
+---
+
+### 16.4 Costo Total del Proyecto
+
+**Costo Total = $145.200.000 + $14.520.000 = $159.720.000 COP**
+
+---
+
+### 16.5 Costos por Fase del Proyecto
+
+| Fase | Costo estimado |
+|------|---------------|
+| Inicio | $10.000.000 |
+| Planificación | $15.000.000 |
+| Preparación de Datos | $40.000.000 |
+| Análisis de Datos | $25.000.000 |
+| Modelado Predictivo | $35.000.000 |
+| Desarrollo Dashboard | $20.000.000 |
+| Documentación y Cierre | $14.720.000 |
+
+---
+
+### 16.6 Justificación del Presupuesto
+
+El presupuesto del proyecto fue estimado considerando el tiempo de dedicación de los recursos humanos involucrados, así como los costos asociados al uso de infraestructura en la nube, herramientas de analítica de datos y gastos operativos.  
+
+Se utilizó como base el cronograma del proyecto, permitiendo calcular el costo en función de la duración de cada fase. Asimismo, se incorporó una reserva de contingencia del 10% para mitigar riesgos asociados a la calidad de los datos, disponibilidad de la infraestructura y ajustes en el modelo predictivo.  
+
+Este enfoque garantiza una estimación realista y alineada con las necesidades técnicas y operativas del proyecto.
+
+
 
 | Concepto | Descripción | Costo estimado |
 |---------|-------------|---------------|
