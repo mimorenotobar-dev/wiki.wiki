@@ -286,7 +286,7 @@ Este enfoque garantiza una estimación realista y alineada con las necesidades t
 
 ### 12.7 Visualización del Presupuesto
 
-
+```mermaid
 pie title Distribución del Presupuesto
     "Recursos Humanos" : 127000000
     "Infraestructura" : 8400000
