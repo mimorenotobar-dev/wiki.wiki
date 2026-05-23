@@ -332,7 +332,7 @@ El proyecto se desarrollará durante un periodo de doce meses comprendido entre 
 
 ## 🟧17. Diseño de la Solución Analítica
 
-# 17.1. Arquitectura del Sistema de Analítica
+### 17.1. Arquitectura del Sistema de Analítica
 
 La arquitectura del sistema propuesto se basa en una integración directa entre la base de datos operacional del proceso de disposición de residuos y herramientas de analítica de datos.
 
@@ -340,37 +340,37 @@ Dado que la información operativa se encuentra almacenada en una base de datos 
 
 La arquitectura propuesta se compone de los siguientes componentes:
 
-# 17.2. **Base de Datos Operacional**
+### 17.2. **Base de Datos Operacional**
    - Motor de base de datos: MySQL
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
-# 17.3. **Extracción de Datos**
+### 17.3. **Extracción de Datos**
    - Conexión directa a la base de datos mediante consultas SQL.
    - Herramientas utilizadas: Python y librerías de conexión a MySQL.
 
-# 17.4. **Procesamiento y Preparación de Datos**
+### 17.4. **Procesamiento y Preparación de Datos**
    - Limpieza, transformación y preparación de los datos.
    - Herramientas utilizadas:
      - Pandas
      - NumPy
      - SQL
 
-# 17.5. **Analítica y Modelos Predictivos**
+### 17.5. **Analítica y Modelos Predictivos**
    - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
    - Algoritmos utilizados:
      - XGBoost
      - Random Forest
      - Modelos de regresión
 
-# 17.6. **Generación de Dataset Analítico**
+### 17.6. **Generación de Dataset Analítico**
    - Creación de conjuntos de datos preparados para análisis y visualización.
 
-# 17.7. **Visualización y Dashboard**
+### 17.7. **Visualización y Dashboard**
    - Implementación de dashboards interactivos para el monitoreo de la operación.
    - Herramienta utilizada: Power BI.
 
-# 17.8. ### Flujo de la Arquitectura
+### 17.8. ### Flujo de la Arquitectura
 
 ```mermaid
 flowchart LR
@@ -384,7 +384,7 @@ E --> F[Dashboard Power BI]
 
 Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
 
-# 17.9. Modelo Predictivo (Python XGBoost)
+### 17.9. Modelo Predictivo (Python XGBoost)
 
 ```python
 import pandas as pd
@@ -404,7 +404,7 @@ model.fit(X_train,y_train)
 pred = model.predict(X_test)
 ```
 
-# 17.10. Diseño del Dashboard
+### 17.10. Diseño del Dashboard
 
 - Operación diaria
 - Congestión por horario
