@@ -561,12 +561,7 @@ https://app.powerbi.com/links/OQL-VXqm7D?ctid=bf1ce8b5-5d39-4bc5-ad6e-07b3e4d7d6
 ![Optimización](https://github.com/mimorenotobar-dev/wiki/blob/main/images/Pagina4.png)
 
 
-## 🟧18. Optimización Logística
-
-Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
-
---
-## 🟧19. Conclusión
+## 🟧18. Conclusión
 
 El proyecto permitirá fortalecer las capacidades de analítica de datos dentro de EMVARIAS y mejorar la eficiencia operativa del relleno sanitario.
 
