@@ -491,14 +491,45 @@ El modelo utiliza variables históricas de:
 - vehículos
 - prestadores
 
-### 17.5.1 Evidencia SQL
+### Evidencia API REST
 
-```sql
-SELECT
-fecha,
-hora_ingreso,
-toneladas
-FROM operacion_residuos
+La API REST fue desarrollada en Python utilizando Flask y SQLAlchemy con el objetivo de exponer información operacional y predictiva en formato JSON para consumo desde Power BI.
+
+La solución permite integrar:
+- base de datos MySQL
+- analítica predictiva
+- servicios REST
+- visualización empresarial
+
+#### Implementación de la API en Python
+
+La siguiente evidencia muestra la implementación del servicio REST desarrollado en Python utilizando Flask.
+
+![Código API Flask](../raw/main/docs/api_codigo_vs.png)
+
+#### Respuesta JSON Operacional
+
+La API permite consultar información operacional del relleno sanitario en formato JSON.
+
+Endpoint utilizado:
+
+```http
+http://127.0.0.1:5000/api/operacion
+
+
+---
+
+### Respuesta JSON Predictivo
+
+```markdown id="7f7q0u"
+### Respuesta JSON Predictiva
+
+El endpoint predictivo integra el modelo XGBoost permitiendo estimar tiempos operativos a partir de datos históricos.
+
+Endpoint utilizado:
+
+```http
+http://127.0.0.1:5000/api/prediccion
 
 ## 17.8 Dashboard Power BI
 
