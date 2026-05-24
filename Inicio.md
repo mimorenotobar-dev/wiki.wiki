@@ -380,14 +380,12 @@ Las principales transformaciones incluyeron:
 
 ### Evidencia Conexión
 
-```python
-from sqlalchemy import create_engine
+Utilizando python hemos se ha realizado conexión a la base de datos con las credenciales suministradas por el cliente.
 
-engine = create_engine(
-"mysql+pymysql://usuario:password@host/bd"
-)
+![Conexión](https://github.com/mimorenotobar-dev/wiki/blob/main/images/conexion.png)
 
-## 17.4 API REST JSON
+
+### 17.4 API REST JSON
 
 Se implementó una API REST utilizando Flask para exponer la información analítica en formato JSON.
 
