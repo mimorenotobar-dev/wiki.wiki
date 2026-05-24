@@ -370,7 +370,7 @@ La arquitectura propuesta se compone de los siguientes componentes:
    - Implementación de dashboards interactivos para el monitoreo de la operación.
    - Herramienta utilizada: Power BI.
 
-### 17.8. ### Flujo de la Arquitectura
+### 17.8. Flujo de la Arquitectura
 
 ```mermaid
 flowchart LR
