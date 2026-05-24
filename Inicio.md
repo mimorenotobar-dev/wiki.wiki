@@ -390,10 +390,15 @@ Posterior a la conexión se ha creado un ETL de extracción:
 
 ![Extracción](https://github.com/mimorenotobar-dev/wiki/blob/main/images/etl_extraccion.png)
 
-El resultado de la extracción se puede ver en el siguiente csv:
+### Evidencia Dataset Analítico
 
-[Descargar dataset_operacion.csv](https://github.com/mimorenotobar-dev/wiki/blob/main/docs/dataset_operacion.csv)
+El siguiente archivo contiene el dataset consolidado utilizado para:
+- análisis descriptivo
+- analítica predictiva
+- entrenamiento del modelo XGBoost
+- construcción del dashboard Power BI
 
+[Descargar Dataset Operacional](https://raw.githubusercontent.com/wiki/mimorenotobar-dev/wiki/docs/dataset_operacion.csv)
 
 ### 17.4 API REST JSON
 
