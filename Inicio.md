@@ -357,7 +357,7 @@ La arquitectura propuesta se compone de los siguientes componentes:
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
-## 13.2 Integración MySQL
+## 17.2 Integración MySQL
 
 Se realizó integración directa con la base de datos MySQL de operación del relleno sanitario.
 
