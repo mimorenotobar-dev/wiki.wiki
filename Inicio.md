@@ -538,6 +538,29 @@ El dashboard incluye:
 - tendencias
 - KPIs estratégicos
 
+### Evidencias del BI
+
+#### Url de acceso al BI publicado:
+
+https://app.powerbi.com/links/OQL-VXqm7D?ctid=bf1ce8b5-5d39-4bc5-ad6e-07b3e4d7d67a&pbi_source=linkShare
+
+#### Resumen ejecutivo
+
+![Ejecutivo](https://github.com/mimorenotobar-dev/wiki/blob/main/images/pagina1.png)
+
+#### Operación logística
+
+![Logística](https://github.com/mimorenotobar-dev/wiki/blob/main/images/Pagina2.png)
+
+#### Analítica predicitva
+
+![Predictiva](https://github.com/mimorenotobar-dev/wiki/blob/main/images/Pagina3.png)
+
+#### Optimización operativa
+
+![Optimización](https://github.com/mimorenotobar-dev/wiki/blob/main/images/Pagina4.png)
+
+
 ## 🟧18. Optimización Logística
 
 Simulación de horarios óptimos de ingreso y distribución de vehículos para reducir tiempos de espera.
