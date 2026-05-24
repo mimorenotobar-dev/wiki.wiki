@@ -338,6 +338,17 @@ La arquitectura del sistema propuesto se basa en una integración directa entre 
 
 Dado que la información operativa se encuentra almacenada en una base de datos MySQL en la nube y se cuenta con acceso administrativo a dicha base de datos, no es necesario implementar una arquitectura de Data Lake o Data Warehouse en esta etapa del proyecto.
 
+### Evidencia Arquitectura
+
+La arquitectura fue diseñada utilizando:
+- MySQL Cloud
+- Python ETL
+- API REST JSON
+- Power BI
+- XGBoost
+
+![Arquitectura](../raw/main/docs/arquitectura.png)
+
 La arquitectura propuesta se compone de los siguientes componentes:
 
 ### 17.2. **Base de Datos Operacional**
@@ -345,9 +356,48 @@ La arquitectura propuesta se compone de los siguientes componentes:
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
+## 13.2 Integración MySQL
+
+Se realizó integración directa con la base de datos MySQL de operación del relleno sanitario.
+
+La conexión permitió acceder a:
+- vehículos
+- toneladas
+- horarios
+- tiempos operativos
+- prestadores
+
+### Evidencia Conexión
+
+```python
+from sqlalchemy import create_engine
+
+engine = create_engine(
+"mysql+pymysql://usuario:password@host/bd"
+)
+
 ### 17.3. **Extracción de Datos**
    - Conexión directa a la base de datos mediante consultas SQL.
    - Herramientas utilizadas: Python y librerías de conexión a MySQL.
+
+
+---
+
+# ✅ 6. AGREGAR “13.3 EVIDENCIA EXTRACCIÓN DATOS”
+
+```markdown
+## 13.3 Evidencia Extracción de Datos
+
+Se realizaron consultas SQL para consolidar información histórica del proceso operativo.
+
+### Evidencia SQL
+
+```sql
+SELECT
+fecha,
+hora_ingreso,
+toneladas
+FROM operacion_residuos
 
 ### 17.4. **Procesamiento y Preparación de Datos**
    - Limpieza, transformación y preparación de los datos.
@@ -356,12 +406,48 @@ La arquitectura propuesta se compone de los siguientes componentes:
      - NumPy
      - SQL
 
+
+---
+
+# ✅ 7. AGREGAR “13.4 EVIDENCIA LIMPIEZA DATOS”
+
+```markdown
+## 13.4 Evidencia Limpieza de Datos
+
+Los datos fueron transformados y limpiados utilizando Python y Pandas.
+
+### Actividades realizadas
+
+- eliminación de nulos
+- validación tipos de datos
+- transformación fechas
+- cálculo tiempos operativos
+
+### Evidencia Python
+
+```python
+df = df.dropna()
+
 ### 17.5. **Analítica y Modelos Predictivos**
    - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
    - Algoritmos utilizados:
      - XGBoost
      - Random Forest
      - Modelos de regresión
+
+
+---
+
+# ✅ 8. AGREGAR “13.5 MODELO PREDICTIVO”
+
+DEBAJO del código XGBoost que ya tienes:
+
+```markdown
+### Evidencia Modelo Predictivo
+
+El modelo predictivo fue desarrollado utilizando XGBoost para estimar tiempos operativos y congestión.
+
+![Modelo](../raw/main/docs/modelo_predictivo.png)
 
 ### 17.6. **Generación de Dataset Analítico**
    - Creación de conjuntos de datos preparados para análisis y visualización.
