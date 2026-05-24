@@ -338,12 +338,6 @@ La arquitectura del sistema propuesto se basa en una integración directa entre 
 
 Dado que la información operativa se encuentra almacenada en una base de datos MySQL en la nube y se cuenta con acceso administrativo a dicha base de datos, no es necesario implementar una arquitectura de Data Lake o Data Warehouse en esta etapa del proyecto.
 
-### Modelo de entidad relación
-
-Para el proyecto se requiere acceder a los datos de las siguientes tablas de la base de datos:
-
-![EER](https://github.com/mimorenotobar-dev/wiki/blob/main/images/eer.png)
-
 ### Evidencia Arquitectura
 
 El diseño de la arquitectura es el siguiente:
@@ -357,7 +351,13 @@ La arquitectura propuesta se compone de los siguientes componentes:
    - Contiene la información histórica y operativa del proceso de disposición de residuos.
    - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
 
-## 17.2 Integración MySQL
+### Modelo de entidad relación
+
+Para el proyecto se requiere acceder a los datos de las siguientes tablas de la base de datos:
+
+![EER](https://github.com/mimorenotobar-dev/wiki/blob/main/images/eer.png)
+
+## 17.3 Integración MySQL
 
 Se realizó integración directa con la base de datos MySQL de operación del relleno sanitario.
 
@@ -377,21 +377,22 @@ engine = create_engine(
 "mysql+pymysql://usuario:password@host/bd"
 )
 
-### 17.3. **Extracción de Datos**
+### 17.4 **Extracción de Datos**
    - Conexión directa a la base de datos mediante consultas SQL.
    - Herramientas utilizadas: Python y librerías de conexión a MySQL.
 
 
 ---
 
-# ✅ 6. AGREGAR “13.3 EVIDENCIA EXTRACCIÓN DATOS”
+#### 17.4.1 AGREGAR “13.3 EVIDENCIA EXTRACCIÓN DATOS”
 
 ```markdown
-## 13.3 Evidencia Extracción de Datos
+
+## 17.5 Evidencia Extracción de Datos
 
 Se realizaron consultas SQL para consolidar información histórica del proceso operativo.
 
-### Evidencia SQL
+### 17.5.1 Evidencia SQL
 
 ```sql
 SELECT
@@ -410,10 +411,10 @@ FROM operacion_residuos
 
 ---
 
-# ✅ 7. AGREGAR “13.4 EVIDENCIA LIMPIEZA DATOS”
+# 17.6 AGREGAR “ EVIDENCIA LIMPIEZA DATOS”
 
 ```markdown
-## 13.4 Evidencia Limpieza de Datos
+## 17.6.1 Evidencia Limpieza de Datos
 
 Los datos fueron transformados y limpiados utilizando Python y Pandas.
 
@@ -439,7 +440,7 @@ df = df.dropna()
 
 ---
 
-# ✅ 8. AGREGAR “13.5 MODELO PREDICTIVO”
+# 17.8. AGREGAR “13.5 MODELO PREDICTIVO”
 
 DEBAJO del código XGBoost que ya tienes:
 
