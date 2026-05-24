@@ -384,6 +384,18 @@ Utilizando python hemos se ha realizado conexión a la base de datos con las cre
 
 ![Conexión](https://github.com/mimorenotobar-dev/wiki/blob/main/images/conexion.png)
 
+### Evidencia Extracción
+
+Posterior a la conexión se ha creado un ETL de extracción:
+
+![Extracción](https://github.com/mimorenotobar-dev/wiki/blob/main/images/etl_extraccion.png)
+
+El resultado de la extracción se puede ver en el siguiente csv:
+
+![Extracción](https://github.com/mimorenotobar-dev/wiki/blob/main/images/etl_extraccion.png)
+
+
+
 
 ### 17.4 API REST JSON
 
