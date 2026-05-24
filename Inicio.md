@@ -353,7 +353,7 @@ La arquitectura fue diseñada utilizando:
 - Power BI
 - XGBoost
 
-![Arquitectura](../raw/main/docs/arquitectura.png)
+![Arquitectura](https://github.com/mimorenotobar-dev/wiki/blob/main/images/arquitectura.png)
 
 La arquitectura propuesta se compone de los siguientes componentes:
 
