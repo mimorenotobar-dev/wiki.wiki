@@ -402,19 +402,27 @@ El siguiente archivo contiene el dataset consolidado utilizado para:
 
 ### 17.4 API REST JSON
 
-Se implementó una API REST utilizando Flask para exponer la información analítica en formato JSON.
+Con el objetivo de facilitar la integración entre los procesos analíticos y las herramientas de visualización, se implementó una API REST desarrollada en Python utilizando Flask.
 
-La API permite:
-- consulta de datos operativos
-- acceso a KPIs
-- integración con Power BI
-- publicación de predicciones
+La API permite exponer información operacional y analítica en formato JSON para su consumo desde Power BI y otros sistemas de análisis.
 
----
+### Funcionalidades de la API
 
-#### 17.4.1 AGREGAR “13.3 EVIDENCIA EXTRACCIÓN DATOS”
+- Consulta de datos operativos
+- Publicación de indicadores
+- Consulta de predicciones
+- Integración con Power BI
+- Disponibilidad de datasets analíticos
 
-```markdown
+### Arquitectura de Integración
+
+```mermaid
+flowchart LR
+
+A[MySQL Cloud] --> B[Python ETL]
+B --> C[API Flask REST]
+C --> D[JSON]
+D --> E[Power BI]
 
 ## 17.5 Modelo Predictivo XGBoost
 
