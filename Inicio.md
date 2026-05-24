@@ -400,7 +400,55 @@ El siguiente archivo contiene el dataset consolidado utilizado para:
 
 [Descargar Dataset Operacional](https://raw.githubusercontent.com/wiki/mimorenotobar-dev/wiki/docs/dataset_operacion.csv)
 
-### 17.4 API REST JSON
+### 17.4 Análisis Descriptivo
+
+Se realizó un análisis descriptivo sobre la información histórica del proceso operativo del relleno sanitario con el objetivo de comprender el comportamiento de las variables operativas.
+
+El análisis permitió identificar:
+- distribución de residuos
+- tiempos promedio de operación
+- vehículos con mayor frecuencia
+- horarios de mayor congestión
+- comportamiento por municipio
+- comportamiento por prestador
+
+### Indicadores Analizados
+
+| Indicador | Descripción |
+|---|---|
+Media | Tiempo promedio |
+Mediana | Valor central |
+Máximo | Mayor tiempo operativo |
+Mínimo | Menor tiempo operativo |
+Desviación estándar | Variabilidad operativa |
+Frecuencia | Cantidad de registros |
+
+### Beneficios del Análisis
+
+- comprensión operativa
+- identificación de comportamientos
+- soporte para modelos predictivos
+- identificación de cuellos de botella
+
+### 17.5 Identificación de Patrones
+
+Se realizaron análisis orientados a identificar patrones operativos relacionados con congestión, tiempos de permanencia y comportamiento logístico.
+
+Los patrones identificados incluyen:
+- horarios críticos
+- días de mayor congestión
+- municipios con mayor frecuencia
+- variación de tiempos por prestador
+- comportamiento por tipo de residuo
+
+### Objetivos del Análisis
+
+- detectar cuellos de botella
+- optimizar horarios
+- mejorar planeación operativa
+- fortalecer toma de decisiones
+
+### 17.6 API REST JSON
 
 Con el objetivo de facilitar la integración entre los procesos analíticos y las herramientas de visualización, se implementó una API REST desarrollada en Python utilizando Flask.
 
@@ -424,7 +472,7 @@ B --> C[API Flask REST]
 C --> D[JSON]
 D --> E[Power BI]
 
-## 17.5 Modelo Predictivo XGBoost
+## 17.7 Modelo Predictivo XGBoost
 
 Se desarrolló un modelo predictivo basado en XGBoost para estimar:
 - tiempos operativos
@@ -446,7 +494,7 @@ hora_ingreso,
 toneladas
 FROM operacion_residuos
 
-## 17.6 Dashboard Power BI
+## 17.8 Dashboard Power BI
 
 Se diseñó un dashboard interactivo en Power BI para monitorear indicadores operativos y predictivos.
 
