@@ -430,6 +430,12 @@ Frecuencia | Cantidad de registros |
 - soporte para modelos predictivos
 - identificación de cuellos de botella
 
+### Evidencia Análisis Descriptivo
+
+El análisis descriptivo permitió comprender el comportamiento histórico de la operación del relleno sanitario.
+
+![Análisis](https://github.com/mimorenotobar-dev/wiki/blob/main/images/analisis_descriptivo.png)
+
 ### 17.5 Identificación de Patrones
 
 Se realizaron análisis orientados a identificar patrones operativos relacionados con congestión, tiempos de permanencia y comportamiento logístico.
