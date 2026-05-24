@@ -342,8 +342,7 @@ Dado que la información operativa se encuentra almacenada en una base de datos 
 
 Para el proyecto se requiere acceder a los datos de las siguientes tablas de la base de datos:
 
-![EER](../raw/main/docs/arquitectura.png)
-![WBS Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/main/images/wbs.png)
+![EER](https://github.com/mimorenotobar-dev/wiki/blob/main/images/eer.png)
 
 ### Evidencia Arquitectura
 
