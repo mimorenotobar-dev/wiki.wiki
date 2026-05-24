@@ -513,7 +513,6 @@ La API permite consultar información operacional del relleno sanitario en forma
 
 Endpoint utilizado:
 
-```http
 http://127.0.0.1:5000/api/operacion
 
 ![JSON operacional](https://github.com/mimorenotobar-dev/wiki/blob/main/images/json_operaciones.png)
@@ -524,7 +523,6 @@ El endpoint predictivo integra el modelo XGBoost permitiendo estimar tiempos ope
 
 Endpoint utilizado:
 
-```http
 http://127.0.0.1:5000/api/prediccion
 
 ![JSON predictivo](https://github.com/mimorenotobar-dev/wiki/blob/main/images/json_prediccion.png)
