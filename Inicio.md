@@ -346,12 +346,7 @@ Para el proyecto se requiere acceder a los datos de las siguientes tablas de la 
 
 ### Evidencia Arquitectura
 
-La arquitectura fue diseñada utilizando:
-- MySQL
-- Python ETL
-- API REST JSON
-- Power BI
-- XGBoost
+El diseño de la arquitectura es el siguiente:
 
 ![Arquitectura](https://github.com/mimorenotobar-dev/wiki/blob/main/images/arquitectura.png)
 
