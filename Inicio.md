@@ -476,19 +476,7 @@ La API permite exponer información operacional y analítica en formato JSON par
 
 ### Arquitectura de Integración
 
-flowchart LR
-
-A[MySQL Cloud] --> B[Python ETL]
-
-B --> C[Modelo Predictivo XGBoost]
-
-B --> D[API REST Flask]
-
-C --> D
-
-D --> E[JSON]
-
-E --> F[Power BI Dashboard]
+![Integración](https://github.com/mimorenotobar-dev/wiki/blob/main/images/arquitectura_integracion.png)
 
 ## 17.7 Modelo Predictivo XGBoost
 
