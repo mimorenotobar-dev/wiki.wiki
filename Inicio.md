@@ -394,6 +394,9 @@ El resultado de la extracción se puede ver en el siguiente csv:
 
 ![Datos Extraídos](https://github.com/mimorenotobar-dev/wiki/blob/main/docs/dataset_operacion.csv)
 [[Media:https://github.com/mimorenotobar-dev/wiki/blob/main/docs/dataset_operacion.csv|Descargar Dataset de Operación]]
+## 📄 Dataset de Operación
+
+[Descargar dataset_operacion.csv](https://github.com/mimorenotobar-dev/wiki/blob/main/docs/dataset_operacion.csv)
 
 
 ### 17.4 API REST JSON
