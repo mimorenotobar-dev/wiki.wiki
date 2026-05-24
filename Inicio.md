@@ -505,7 +505,7 @@ La solución permite integrar:
 
 La siguiente evidencia muestra la implementación del servicio REST desarrollado en Python utilizando Flask.
 
-![Código API Flask](../raw/main/docs/api_codigo_vs.png)
+![API](https://github.com/mimorenotobar-dev/wiki/blob/main/images/api.png)
 
 #### Respuesta JSON Operacional
 
@@ -516,13 +516,9 @@ Endpoint utilizado:
 ```http
 http://127.0.0.1:5000/api/operacion
 
+![JSON operacional](https://github.com/mimorenotobar-dev/wiki/blob/main/images/json_operaciones.png)
 
----
-
-### Respuesta JSON Predictivo
-
-```markdown id="7f7q0u"
-### Respuesta JSON Predictiva
+#### Respuesta JSON Predictiva
 
 El endpoint predictivo integra el modelo XGBoost permitiendo estimar tiempos operativos a partir de datos históricos.
 
@@ -530,6 +526,8 @@ Endpoint utilizado:
 
 ```http
 http://127.0.0.1:5000/api/prediccion
+
+![JSON predictivo](https://github.com/mimorenotobar-dev/wiki/blob/main/images/json_prediccion.png)
 
 ## 17.8 Dashboard Power BI
 
