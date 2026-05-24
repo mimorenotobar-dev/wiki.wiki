@@ -392,9 +392,7 @@ Posterior a la conexión se ha creado un ETL de extracción:
 
 El resultado de la extracción se puede ver en el siguiente csv:
 
-![Extracción](https://github.com/mimorenotobar-dev/wiki/blob/main/images/etl_extraccion.png)
-
-
+![Datos Extraídos](https://github.com/mimorenotobar-dev/wiki/blob/main/docs/dataset_operacion.csv)
 
 
 ### 17.4 API REST JSON
