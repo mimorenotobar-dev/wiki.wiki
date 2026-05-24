@@ -454,6 +454,12 @@ Los patrones identificados incluyen:
 - mejorar planeación operativa
 - fortalecer toma de decisiones
 
+### Evidencia Identificación de Patrones
+
+Se identificaron horarios críticos y comportamientos recurrentes en la operación del relleno sanitario.
+
+![Patrones](https://github.com/mimorenotobar-dev/wiki/blob/main/images/patrones.png)
+
 ### 17.6 API REST JSON
 
 Con el objetivo de facilitar la integración entre los procesos analíticos y las herramientas de visualización, se implementó una API REST desarrollada en Python utilizando Flask.
