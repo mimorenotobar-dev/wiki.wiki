@@ -338,10 +338,17 @@ La arquitectura del sistema propuesto se basa en una integración directa entre 
 
 Dado que la información operativa se encuentra almacenada en una base de datos MySQL en la nube y se cuenta con acceso administrativo a dicha base de datos, no es necesario implementar una arquitectura de Data Lake o Data Warehouse en esta etapa del proyecto.
 
+### Modelo de entidad relación
+
+Para el proyecto se requiere acceder a los datos de las siguientes tablas de la base de datos:
+
+![EER](../raw/main/docs/arquitectura.png)
+![WBS Proyecto](https://github.com/mimorenotobar-dev/wiki/blob/main/images/wbs.png)
+
 ### Evidencia Arquitectura
 
 La arquitectura fue diseñada utilizando:
-- MySQL Cloud
+- MySQL
 - Python ETL
 - API REST JSON
 - Power BI
