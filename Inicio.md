@@ -347,9 +347,16 @@ El diseño de la arquitectura es el siguiente:
 La arquitectura propuesta se compone de los siguientes componentes:
 
 ### 17.2. **Base de Datos Operacional**
-   - Motor de base de datos: MySQL
-   - Contiene la información histórica y operativa del proceso de disposición de residuos.
-   - Incluye registros de vehículos, prestadores, toneladas transportadas y tiempos operativos.
+
+La fuente principal de información corresponde a la base de datos MySQL del sistema operacional del relleno sanitario.
+
+Las tablas principales utilizadas fueron:
+- pesos
+- empresas
+- municipios
+- tipos_residuo
+
+La integración se realizó mediante Python y SQLAlchemy para permitir la extracción y consolidación de información operativa.
 
 ### Modelo de entidad relación
 
