@@ -364,16 +364,19 @@ Para el proyecto se requiere acceder a los datos de las siguientes tablas de la 
 
 ![EER](https://github.com/mimorenotobar-dev/wiki/blob/main/images/eer.png)
 
-## 17.3 Integración MySQL
+### 17.3 Pipeline de Datos
 
-Se realizó integración directa con la base de datos MySQL de operación del relleno sanitario.
+Se implementó un proceso ETL en Python para:
+- extracción
+- limpieza
+- transformación
+- generación del dataset analítico
 
-La conexión permitió acceder a:
-- vehículos
-- toneladas
-- horarios
-- tiempos operativos
-- prestadores
+Las principales transformaciones incluyeron:
+- eliminación de nulos
+- cálculo de tiempos operativos
+- validación de formatos
+- generación de variables derivadas
 
 ### Evidencia Conexión
 
@@ -384,10 +387,15 @@ engine = create_engine(
 "mysql+pymysql://usuario:password@host/bd"
 )
 
-### 17.4 **Extracción de Datos**
-   - Conexión directa a la base de datos mediante consultas SQL.
-   - Herramientas utilizadas: Python y librerías de conexión a MySQL.
+## 17.4 API REST JSON
 
+Se implementó una API REST utilizando Flask para exponer la información analítica en formato JSON.
+
+La API permite:
+- consulta de datos operativos
+- acceso a KPIs
+- integración con Power BI
+- publicación de predicciones
 
 ---
 
@@ -395,9 +403,18 @@ engine = create_engine(
 
 ```markdown
 
-## 17.5 Evidencia Extracción de Datos
+## 17.5 Modelo Predictivo XGBoost
 
-Se realizaron consultas SQL para consolidar información histórica del proceso operativo.
+Se desarrolló un modelo predictivo basado en XGBoost para estimar:
+- tiempos operativos
+- congestión vehicular
+- comportamiento logístico
+
+El modelo utiliza variables históricas de:
+- horarios
+- toneladas
+- vehículos
+- prestadores
 
 ### 17.5.1 Evidencia SQL
 
@@ -408,106 +425,16 @@ hora_ingreso,
 toneladas
 FROM operacion_residuos
 
-### 17.4. **Procesamiento y Preparación de Datos**
-   - Limpieza, transformación y preparación de los datos.
-   - Herramientas utilizadas:
-     - Pandas
-     - NumPy
-     - SQL
+## 17.6 Dashboard Power BI
 
+Se diseñó un dashboard interactivo en Power BI para monitorear indicadores operativos y predictivos.
 
----
-
-# 17.6 AGREGAR “ EVIDENCIA LIMPIEZA DATOS”
-
-```markdown
-## 17.6.1 Evidencia Limpieza de Datos
-
-Los datos fueron transformados y limpiados utilizando Python y Pandas.
-
-### Actividades realizadas
-
-- eliminación de nulos
-- validación tipos de datos
-- transformación fechas
-- cálculo tiempos operativos
-
-### Evidencia Python
-
-```python
-df = df.dropna()
-
-### 17.5. **Analítica y Modelos Predictivos**
-   - Desarrollo de modelos de machine learning para analizar y predecir tiempos operativos.
-   - Algoritmos utilizados:
-     - XGBoost
-     - Random Forest
-     - Modelos de regresión
-
-
----
-
-# 17.8. AGREGAR “13.5 MODELO PREDICTIVO”
-
-DEBAJO del código XGBoost que ya tienes:
-
-```markdown
-### Evidencia Modelo Predictivo
-
-El modelo predictivo fue desarrollado utilizando XGBoost para estimar tiempos operativos y congestión.
-
-![Modelo](../raw/main/docs/modelo_predictivo.png)
-
-### 17.6. **Generación de Dataset Analítico**
-   - Creación de conjuntos de datos preparados para análisis y visualización.
-
-### 17.7. **Visualización y Dashboard**
-   - Implementación de dashboards interactivos para el monitoreo de la operación.
-   - Herramienta utilizada: Power BI.
-
-### 17.8. Flujo de la Arquitectura
-
-```mermaid
-flowchart LR
-
-A[Base de Datos MySQL en la nube] --> B[Extracción de datos SQL / Python]
-B --> C[Procesamiento y limpieza de datos]
-C --> D[Modelos predictivos]
-D --> E[Dataset analítico]
-E --> F[Dashboard Power BI]
-```
-
-Esta arquitectura permite implementar analítica avanzada sobre la operación del relleno sanitario sin necesidad de infraestructuras adicionales de almacenamiento masivo, aprovechando la base de datos existente del sistema operativo.
-
-### 17.9. Modelo Predictivo (Python XGBoost)
-
-```python
-import pandas as pd
-from xgboost import XGBRegressor
-from sklearn.model_selection import train_test_split
-
-data = pd.read_csv("datos_operacion.csv")
-
-X = data[['hora_ingreso','toneladas']]
-y = data['tiempo_total']
-
-X_train,X_test,y_train,y_test = train_test_split(X,y,test_size=0.2)
-
-model = XGBRegressor()
-model.fit(X_train,y_train)
-
-pred = model.predict(X_test)
-```
-
-### 17.10. Diseño del Dashboard
-
-- Operación diaria
-- Congestión por horario
-- Predicción de tiempos
-- Tendencias históricas
-- Monitoreo en tiempo real
-- Indicadores estratégicos
-- Impacto ambiental
+El dashboard incluye:
+- operación diaria
+- congestión
+- predicción
+- tendencias
+- KPIs estratégicos
 
 ## 🟧18. Optimización Logística
 
