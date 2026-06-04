@@ -517,15 +517,15 @@ http://127.0.0.1:5000/api/operacion
 
 ![JSON operacional](https://github.com/mimorenotobar-dev/wiki/blob/main/images/operaciones.png)
 
-#### Respuesta JSON Predictiva
+#### Seguridad API REST
 
-El endpoint predictivo integra el modelo XGBoost permitiendo estimar tiempos operativos a partir de datos históricos.
+La API implementa autenticación mediante Bearer Token utilizando encabezados HTTP Authorization.
 
-Endpoint utilizado:
+Ejemplo:
 
-http://127.0.0.1:5000/api/prediccion
+Authorization: Bearer ****************
 
-![JSON predictivo](https://github.com/mimorenotobar-dev/wiki/blob/main/images/json_prediccion.png)
+Solo clientes autorizados pueden consumir los servicios REST utilizados por Power BI.
 
 ## 17.8 Dashboard Power BI
 
